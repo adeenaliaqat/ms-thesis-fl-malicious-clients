@@ -1,0 +1,33 @@
+alpha,segment,design,macro_f1,benign_fpr
+0.1,static,B1 single-round,0.941 ± 0.102,0.044 ± 0.012
+0.1,static,short window (3),0.908 ± 0.111,0.044 ± 0.021
+0.1,static,B2 cumulative,0.911 ± 0.158,0.013 ± 0.021
+0.1,static,P decayed (0.7),0.903 ± 0.115,0.024 ± 0.013
+0.1,switch before,B1 single-round,0.946 ± 0.102,0.014 ± 0.009
+0.1,switch before,short window (3),0.930 ± 0.100,0.013 ± 0.009
+0.1,switch before,B2 cumulative,0.923 ± 0.142,0.009 ± 0.017
+0.1,switch before,P decayed (0.7),0.931 ± 0.099,0.007 ± 0.012
+0.1,switch r11-15,B1 single-round,0.857 ± 0.047,0.065 ± 0.018
+0.1,switch r11-15,short window (3),0.780 ± 0.016,0.055 ± 0.030
+0.1,switch r11-15,B2 cumulative,0.666 ± 0.156,0.013 ± 0.025
+0.1,switch r11-15,P decayed (0.7),0.765 ± 0.034,0.020 ± 0.020
+0.1,switch r16-20,B1 single-round,0.893 ± 0.048,0.068 ± 0.036
+0.1,switch r16-20,short window (3),0.880 ± 0.064,0.080 ± 0.055
+0.1,switch r16-20,B2 cumulative,0.856 ± 0.110,0.015 ± 0.024
+0.1,switch r16-20,P decayed (0.7),0.906 ± 0.048,0.055 ± 0.028
+100.0,static,B1 single-round,0.984 ± 0.017,0.004 ± 0.004
+100.0,static,short window (3),0.990 ± 0.011,0.001 ± 0.003
+100.0,static,B2 cumulative,0.974 ± 0.040,0.001 ± 0.003
+100.0,static,P decayed (0.7),0.991 ± 0.012,0.004 ± 0.005
+100.0,switch before,B1 single-round,0.974 ± 0.025,0.005 ± 0.006
+100.0,switch before,short window (3),0.979 ± 0.024,0.003 ± 0.005
+100.0,switch before,B2 cumulative,0.986 ± 0.012,0.003 ± 0.005
+100.0,switch before,P decayed (0.7),0.992 ± 0.010,0.003 ± 0.005
+100.0,switch r11-15,B1 single-round,0.987 ± 0.016,0.003 ± 0.005
+100.0,switch r11-15,short window (3),0.940 ± 0.025,0.000 ± 0.000
+100.0,switch r11-15,B2 cumulative,0.884 ± 0.039,0.000 ± 0.000
+100.0,switch r11-15,P decayed (0.7),0.903 ± 0.025,0.000 ± 0.000
+100.0,switch r16-20,B1 single-round,1.000 ± 0.000,0.000 ± 0.000
+100.0,switch r16-20,short window (3),1.000 ± 0.000,0.000 ± 0.000
+100.0,switch r16-20,B2 cumulative,1.000 ± 0.000,0.000 ± 0.000
+100.0,switch r16-20,P decayed (0.7),0.993 ± 0.014,0.005 ± 0.010

@@ -1,5 +1,0 @@
-alpha,schedule,lf_client_rounds,zero_effect,mean_flipped
-0.1,static,100,0.8,0.4
-0.1,switch,110,0.45454545454545453,72.36363636363636
-100.0,static,100,0.0,62.2
-100.0,switch,110,0.0,60.63636363636363

@@ -1,0 +1,48 @@
+base done
+base+layers done
+base+peers done
+base+history done
+base+fcrows done
+base+all done
+# Label-flip feature experiment (grouped 5-fold CV by seed, MNIST grid, 15 seeds)
+
+| feature set | alpha | macro-F1 | benign FPR | label-flip recall | label-flip typed |
+|---|---|---|---|---|---|
+| base | 0.1 | 0.908 | 0.038 | 0.739 | 0.738 |
+| base | 0.5 | 0.974 | 0.010 | 0.919 | 0.919 |
+| base | 100.0 | 0.996 | 0.000 | 0.977 | 0.975 |
+| base+layers | 0.1 | 0.910 | 0.036 | 0.733 | 0.732 |
+| base+layers | 0.5 | 0.975 | 0.009 | 0.924 | 0.924 |
+| base+layers | 100.0 | 0.996 | 0.000 | 0.979 | 0.978 |
+| base+peers | 0.1 | 0.936 | 0.025 | 0.811 | 0.810 |
+| base+peers | 0.5 | 0.978 | 0.008 | 0.940 | 0.939 |
+| base+peers | 100.0 | 0.998 | 0.000 | 0.993 | 0.991 |
+| base+history | 0.1 | 0.909 | 0.038 | 0.748 | 0.747 |
+| base+history | 0.5 | 0.976 | 0.009 | 0.926 | 0.925 |
+| base+history | 100.0 | 0.997 | 0.000 | 0.977 | 0.977 |
+| base+fcrows | 0.1 | 0.924 | 0.023 | 0.718 | 0.718 |
+| base+fcrows | 0.5 | 0.977 | 0.010 | 0.945 | 0.944 |
+| base+fcrows | 100.0 | 0.998 | 0.000 | 0.991 | 0.989 |
+| base+all | 0.1 | 0.944 | 0.020 | 0.803 | 0.802 |
+| base+all | 0.5 | 0.984 | 0.006 | 0.959 | 0.959 |
+| base+all | 100.0 | 0.999 | 0.000 | 0.996 | 0.996 |
+
+## Paired tests vs base (per seed/frac/alpha means; Wilcoxon, Holm-corrected over all rows)
+
+| set | alpha | d macro-F1 | d lf_recall | p (lf_recall) | p (macro-F1) |
+|---|---|---|---|---|---|
+| base+layers | 0.1 | +0.0013 | -0.0063 | 1.0000 | 1.0000 |
+| base+layers | 0.5 | +0.0007 | +0.0048 | 1.0000 | 1.0000 |
+| base+layers | 100.0 | +0.0003 | +0.0024 | 1.0000 | 1.0000 |
+| base+peers | 0.1 | +0.0274 | +0.0714 | 0.0828 | 0.0085 |
+| base+peers | 0.5 | +0.0040 | +0.0204 | 0.2720 | 1.0000 |
+| base+peers | 100.0 | +0.0020 | +0.0156 | 0.0928 | 0.1048 |
+| base+history | 0.1 | +0.0007 | +0.0084 | 0.7453 | 1.0000 |
+| base+history | 0.5 | +0.0015 | +0.0067 | 1.0000 | 1.0000 |
+| base+history | 100.0 | +0.0006 | -0.0001 | 1.0000 | 1.0000 |
+| base+fcrows | 0.1 | +0.0156 | -0.0211 | 0.4195 | 0.0018 |
+| base+fcrows | 0.5 | +0.0029 | +0.0253 | 0.2478 | 1.0000 |
+| base+fcrows | 100.0 | +0.0019 | +0.0140 | 0.0928 | 0.0928 |
+| base+all | 0.1 | +0.0356 | +0.0634 | 0.0799 | 0.0018 |
+| base+all | 0.5 | +0.0099 | +0.0400 | 0.0254 | 0.0085 |
+| base+all | 100.0 | +0.0033 | +0.0190 | 0.0799 | 0.0366 |
