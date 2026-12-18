@@ -1,6 +1,0 @@
-# Only needed to rebuild the synopsis PDF/HTML, the slides and the literature scripts
--r requirements.txt
-python-docx>=1.1
-python-pptx>=1.0
-pypandoc_binary>=1.13
-pymupdf>=1.24

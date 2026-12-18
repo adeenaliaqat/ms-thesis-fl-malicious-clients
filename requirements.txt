@@ -1,3 +1,4 @@
+# core: simulator, experiments, analysis, detector
 numpy>=2.0
 pandas>=2.2
 scipy>=1.13
@@ -7,3 +8,8 @@ tabulate>=0.9
 joblib>=1.4
 torch>=2.3
 torchvision>=0.18
+# only used by tools/ (synopsis and slide build, literature scripts)
+python-docx>=1.1
+python-pptx>=1.0
+pypandoc_binary>=1.13
+pymupdf>=1.24
