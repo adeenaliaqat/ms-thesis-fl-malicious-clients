@@ -21,7 +21,7 @@ Assumption: **synopsis / proposal defence** (approval of the plan, not results).
 | 5 Cost check | Is the detector expensive? | 0.036 s/round at 20 clients; 4.2 s at 100 clients x 1M params | Not an obstacle at this scale |
 | 6 Large study (1,006 runs) | Do findings hold at scale and on a second dataset? | Heterogeneity dominates; class-aware +0.008 over hard binary at alpha 0.1 (15/18 seeds, p = 0.001), nothing elsewhere; persistence lowers recall; weak attacks and label flipping missed; replicates on Fashion-MNIST | Mitigation stays exploratory; corrected earlier claims (see `docs/notes/results/overnight_results.md`) |
 
-Full answers to the supervisor-style questions on cryptography, attack types, cost, open source, deployment, peer blocking and the Data Science link are in `docs/notes/study/questions_answered.md`.
+Full answers to the supervisor-style questions on cryptography, attack types, cost, open source, deployment, peer blocking and the Data Science link are in `docs/defence/concepts_and_faq.md`.
 
 ## Questions and answer outlines
 
