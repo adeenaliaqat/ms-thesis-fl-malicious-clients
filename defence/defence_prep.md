@@ -19,9 +19,9 @@ Assumption: **synopsis / proposal defence** (approval of the plan, not results).
 | 3 Closed loop, stronger attacks + soft control (64 runs) | Does naming matter beyond a graded response? | Class-aware +0.019 over hard binary, +0.011 over soft; half from graded response; 12-14% honest flagged at alpha 0.1; median 0.607 | Mitigation exploratory; false accusation is the core |
 | 4 Abstention (offline) | Can a threshold control false accusations? | 9.4% to 5.4% for about 9 points recall; cost on label flip; withheld label flip silently benign 92% | RQ3 and H3 reworded |
 | 5 Cost check | Is the detector expensive? | 0.036 s/round at 20 clients; 4.2 s at 100 clients x 1M params | Not an obstacle at this scale |
-| 6 Large study (1,006 runs) | Do findings hold at scale and on a second dataset? | Heterogeneity dominates; class-aware +0.008 over hard binary at alpha 0.1 (15/18 seeds, p = 0.001), nothing elsewhere; persistence lowers recall; weak attacks and label flipping missed; replicates on Fashion-MNIST | Mitigation stays exploratory; corrected earlier claims (see `notes/overnight_results.md`) |
+| 6 Large study (1,006 runs) | Do findings hold at scale and on a second dataset? | Heterogeneity dominates; class-aware +0.008 over hard binary at alpha 0.1 (15/18 seeds, p = 0.001), nothing elsewhere; persistence lowers recall; weak attacks and label flipping missed; replicates on Fashion-MNIST | Mitigation stays exploratory; corrected earlier claims (see `notes/results/overnight_results.md`) |
 
-Full answers to the supervisor-style questions on cryptography, attack types, cost, open source, deployment, peer blocking and the Data Science link are in `notes/questions_answered.md`.
+Full answers to the supervisor-style questions on cryptography, attack types, cost, open source, deployment, peer blocking and the Data Science link are in `notes/study/questions_answered.md`.
 
 ## Questions and answer outlines
 
@@ -105,12 +105,12 @@ Full answers to the supervisor-style questions on cryptography, attack types, co
 
 
 ## Addendum: feature experiment and detector check (18 Dec)
-- Peer-similarity features lift label-flip recall at alpha 0.1 from 0.739 to 0.811 (macro-F1 +0.027, Holm p 0.008); recall gain itself p 0.08, so call it promising. See notes/feature_exp_results.md.
-- Prototype audit tool: 27 held-out runs, honest accused 0 to 2.2%, 108/108 attackers flagged, 0 honest flagged; out-of-setting (Fashion-MNIST, weaker attacks, 40 clients) it degrades. See notes/detector_check_results.md.
+- Peer-similarity features lift label-flip recall at alpha 0.1 from 0.739 to 0.811 (macro-F1 +0.027, Holm p 0.008); recall gain itself p 0.08, so call it promising. See notes/results/feature_exp_results.md.
+- Prototype audit tool: 27 held-out runs, honest accused 0 to 2.2%, 108/108 attackers flagged, 0 honest flagged; out-of-setting (Fashion-MNIST, weaker attacks, 40 clients) it degrades. See notes/results/detector_check_results.md.
 - Likely question: Is 100% client flagging believable? Answer: one held-out seed, same simulator and attack settings, so it is an in-setting sanity check, not generalisation evidence; the stress table shows where it fails.
 
 - Literature: see literature/related_work_summary.md. Verdict: partially novel; no abstract found that assigns attack TYPE. Expect: 'why supervised typing when unsupervised detectors (WaSA) need no attack labels?' and 'does TMRGNN already do this?' (abstract says binary detection, full text not read).
 
-- Significance (notes/significance_holm_results.md): Holm over 11 key claims leaves 8 significant; not significant: soft vs hard binary (0.93), class-aware vs binary at alpha 100 (0.057), peer-feature label-flip recall gain (0.16). Fashion-MNIST transfer: peer features cut honest accusations at alpha 0.1 (9/10 seeds, Holm p 0.035); macro-F1 and label-flip recall gains not significant. Say 'promising, not settled'.
+- Significance (notes/results/significance_holm_results.md): Holm over 11 key claims leaves 8 significant; not significant: soft vs hard binary (0.93), class-aware vs binary at alpha 100 (0.057), peer-feature label-flip recall gain (0.16). Fashion-MNIST transfer: peer features cut honest accusations at alpha 0.1 (9/10 seeds, Holm p 0.035); macro-F1 and label-flip recall gains not significant. Say 'promising, not settled'.
 
 - Corrected after reading full texts: Ma et al. 2025 does not list switching as future work (only Gupta/MUD-HoG does). MUD-HoG already separates untargeted, targeted, unreliable and normal clients by rules, so say 'rule-based differentiation, no per-client type confusion matrix, no abstention'. TMRGNN gives one anomaly score and a binary vote.

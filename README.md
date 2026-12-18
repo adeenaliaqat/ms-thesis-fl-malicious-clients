@@ -25,15 +25,21 @@ Tested with Python 3.11, CPU-only PyTorch. No GPU is needed. A 20-client, 20-rou
 |---|---|
 | `docs/` | Synopsis: `MS_Thesis_Synopsis.docx` (final), `.pdf`, `.html`; the supervisor roadmap |
 | `defence/` | Slides, preparation notes, study guide |
-| `notes/` | Result notes for each experiment, `PROJECT_LOG.md` (decisions and status) |
+| `notes/results/` | One note per experiment with the numbers (closed loop, abstention, overnight study, held-out types, significance, detector check) |
+| `notes/design/` | How the idea developed: core idea, version changes, synopsis review |
+| `notes/study/` | Study notes (security concepts, attack types, FAQ); `notes/PROJECT_LOG.md` holds decisions and status |
 | `literature/` | Search log, candidate lists, related-work summary |
 | `code/fl/` | Simulator package: data partitioning, model, attacks, features, FedAvg loop |
-| `code/experiments/` | Scripts that generate runs: pilots, closed loop, grid and sweeps (`logs3.py`), overnight queue |
-| `code/analysis/` | Analysis and statistics scripts and the offline experiments |
+| `code/experiments/pilots/` | Early pilots: open-loop, closed-loop, weak and strong attacks |
+| `code/experiments/study/` | Large study: `logs3.py` (grid and sweeps), `closed_loop2.py`, `overnight.py` (resumable queue) |
+| `code/analysis/pilots/` | Analysis of the early pilots |
+| `code/analysis/study/` | Large-study pipeline: `an_*.py`, `run_all_analysis.py` |
+| `code/analysis/offline/` | Offline experiments on saved logs: abstention, persistence, transfer, change detection, peer features, held-out types, significance |
 | `code/detector/` | Prototype detector: `detector.py` (train, audit), checks and stress tests; see its README |
 | `code/tests/` | Unit checks for the attack library |
-| `code/tools/` | Literature search and verification, synopsis PDF build, slide build |
-| `code/runs/` | Run logs (CSV/JSON in Git) and result tables; raw updates are not in Git |
+| `code/tools/literature/` | Literature search, citation checks |
+| `code/tools/documents/` | Synopsis PDF/HTML build, slide build |
+| `code/runs/` | Machine-written output: run logs (CSV/JSON in Git), result tables, analysis folders; raw updates are not in Git |
 | `run.py` | Single entry point (above) |
 
 ## Data
@@ -47,11 +53,11 @@ The 627 raw update files (`.npz`, about 9 GB) are not in Git. See `code/runs/DAT
 | Attack unit checks | `python run.py test` |
 | Closed-loop mitigation, 18 seeds | `python run.py analysis` (`closed_results.md`) |
 | Full MNIST grid, 15 seeds | `python run.py analysis` (`grid_results.md`) |
-| All analyses | `python code/analysis/run_all_analysis.py runs/analysis_all` from inside `code/` |
+| All analyses | `python code/analysis/study/run_all_analysis.py runs/analysis_all` from inside `code/` |
 | Detector audit | `python run.py demo` |
-| Peer features, held-out attack types, significance | `code/analysis/feature_exp.py`, `heldout_type.py`, `significance_final.py` (need the raw files) |
+| Peer features, held-out attack types, significance | `code/analysis/offline/feature_exp.py`, `heldout_type.py`, `significance_final.py` (need the raw files) |
 
-Reported numbers and their sources: `notes/overnight_results.md`, `notes/significance_holm_results.md`, `notes/heldout_attack_type_results.md`.
+Reported numbers and their sources: `notes/results/overnight_results.md`, `notes/results/significance_holm_results.md`, `notes/results/heldout_attack_type_results.md`.
 
 ## Status and limits
 

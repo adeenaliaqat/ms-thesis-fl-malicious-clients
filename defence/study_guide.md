@@ -1,6 +1,6 @@
 # Thesis study guide: what you must be able to explain
 
-How to use this: read a section, close it, explain it aloud in your own words, then check. If you cannot explain a number or a method, do not say it in the room. Numbers come from `notes/overnight_results.md`, `notes/*_results.md` and the synopsis (v9).
+How to use this: read a section, close it, explain it aloud in your own words, then check. If you cannot explain a number or a method, do not say it in the room. Numbers come from `notes/results/overnight_results.md`, `notes/*_results.md` and the synopsis (v9).
 
 ---
 ## 1. The idea in 60 seconds
