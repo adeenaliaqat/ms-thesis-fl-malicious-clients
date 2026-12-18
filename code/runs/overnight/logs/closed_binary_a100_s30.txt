@@ -1,0 +1,1 @@
+binary_a100_s30 last5 0.978 benign_excl 0.014 att_excl 0.992 (223s)

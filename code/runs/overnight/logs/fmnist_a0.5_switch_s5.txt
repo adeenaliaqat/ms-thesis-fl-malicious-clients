@@ -1,0 +1,1 @@
+fmnist_a0.5_f0.3_switch_s5 229s final acc 0.789

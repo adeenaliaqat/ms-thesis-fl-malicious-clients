@@ -1,0 +1,1 @@
+mnist_a0.5_f0.2_static_s4 226s final acc 0.947

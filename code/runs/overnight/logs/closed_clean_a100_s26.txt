@@ -1,0 +1,1 @@
+clean_a100_s26 last5 0.976 benign_excl 0.000 att_excl 0.000 (221s)

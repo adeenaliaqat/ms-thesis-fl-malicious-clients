@@ -1,0 +1,1 @@
+mnist_a100_f0.1_alternate_s4 225s final acc 0.976

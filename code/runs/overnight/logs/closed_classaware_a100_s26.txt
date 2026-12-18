@@ -1,0 +1,1 @@
+classaware_a100_s26 last5 0.975 benign_excl 0.000 att_excl 0.708 (227s)

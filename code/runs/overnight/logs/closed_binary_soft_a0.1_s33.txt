@@ -1,0 +1,1 @@
+binary_soft_a0.1_s33 last5 0.918 benign_excl 0.000 att_excl 0.000 (283s)

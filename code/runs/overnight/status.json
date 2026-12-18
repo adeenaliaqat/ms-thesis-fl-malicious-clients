@@ -1,0 +1,73 @@
+{
+  "elapsed_h": 11.952771524455812,
+  "done": 1006,
+  "total": 1006,
+  "tiers": {
+    "0_analysis": {
+      "total": 1,
+      "done": 1,
+      "running": 0,
+      "failed": 0
+    },
+    "1_large_scale": {
+      "total": 4,
+      "done": 4,
+      "running": 0,
+      "failed": 0
+    },
+    "2_closed_seeds20-29": {
+      "total": 210,
+      "done": 210,
+      "running": 0,
+      "failed": 0
+    },
+    "3_grid_fmnist_seeds0-4": {
+      "total": 180,
+      "done": 180,
+      "running": 0,
+      "failed": 0
+    },
+    "4_attack_strength_sweep": {
+      "total": 72,
+      "done": 72,
+      "running": 0,
+      "failed": 0
+    },
+    "5_samples_per_client_sweep": {
+      "total": 32,
+      "done": 32,
+      "running": 0,
+      "failed": 0
+    },
+    "6_federation_size_sweep": {
+      "total": 24,
+      "done": 24,
+      "running": 0,
+      "failed": 0
+    },
+    "7_closed_seeds30-33": {
+      "total": 84,
+      "done": 84,
+      "running": 0,
+      "failed": 0
+    },
+    "8_grid_fmnist_seeds5-9": {
+      "total": 180,
+      "done": 180,
+      "running": 0,
+      "failed": 0
+    },
+    "9_closed_seeds34-37": {
+      "total": 84,
+      "done": 84,
+      "running": 0,
+      "failed": 0
+    },
+    "10_grid_seeds10-14": {
+      "total": 135,
+      "done": 135,
+      "running": 0,
+      "failed": 0
+    }
+  }
+}

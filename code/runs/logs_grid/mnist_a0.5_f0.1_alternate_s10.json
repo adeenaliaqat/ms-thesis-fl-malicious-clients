@@ -1,0 +1,17 @@
+{
+  "dataset": "mnist",
+  "alpha": 0.5,
+  "frac": 0.1,
+  "schedule": "alternate",
+  "seed": 10,
+  "clients": 20,
+  "rounds": 20,
+  "local_epochs": 2,
+  "samples": 600,
+  "out": "runs/logs_grid",
+  "noise_mult": 2.0,
+  "stealth_z": 1.0,
+  "tag": "",
+  "sec": 228.06829452514648,
+  "final_acc": 0.9699
+}

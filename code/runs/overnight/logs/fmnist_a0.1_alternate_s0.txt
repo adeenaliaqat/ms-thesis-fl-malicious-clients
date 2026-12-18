@@ -1,0 +1,1 @@
+fmnist_a0.1_f0.3_alternate_s0 231s final acc 0.661

@@ -1,0 +1,1 @@
+binary_a0.5_s37 last5 0.965 benign_excl 0.146 att_excl 0.975 (232s)

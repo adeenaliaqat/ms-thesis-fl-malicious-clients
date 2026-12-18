@@ -1,0 +1,1 @@
+mnist_a100_f0.3_switch_s0_n200 119s final acc 0.950

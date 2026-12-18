@@ -1,0 +1,17 @@
+{
+  "dataset": "fmnist",
+  "alpha": 100.0,
+  "frac": 0.3,
+  "schedule": "alternate",
+  "seed": 7,
+  "clients": 20,
+  "rounds": 20,
+  "local_epochs": 2,
+  "samples": 600,
+  "out": "runs/logs_fmnist",
+  "noise_mult": 2.0,
+  "stealth_z": 1.0,
+  "tag": "",
+  "sec": 230.13425660133362,
+  "final_acc": 0.8367
+}

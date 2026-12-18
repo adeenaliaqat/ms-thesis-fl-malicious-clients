@@ -1,0 +1,1 @@
+fmnist_a0.5_f0.3_static_s5 232s final acc 0.792

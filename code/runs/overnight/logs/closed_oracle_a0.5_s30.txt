@@ -1,0 +1,1 @@
+oracle_a0.5_s30 last5 0.972 benign_excl 0.000 att_excl 1.000 (222s)

@@ -1,0 +1,1 @@
+fmnist_a0.1_f0.3_switch_s2 229s final acc 0.587

@@ -1,0 +1,1 @@
+mnist_a0.5_f0.3_switch_s4_x2 229s final acc 0.954
