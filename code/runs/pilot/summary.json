@@ -1,0 +1,51 @@
+{
+  "total_sec": 1564.186895608902,
+  "args": {
+    "alphas": [
+      0.1
+    ],
+    "schedules": [
+      "static"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "clients": 20,
+    "rounds": 20,
+    "local_epochs": 2,
+    "samples": 600,
+    "frac": 0.2,
+    "out": "runs/pilot"
+  },
+  "runs": [
+    {
+      "run": "a0.1_static_s0",
+      "sec": 314.51365303993225,
+      "final_acc": 0.9412
+    },
+    {
+      "run": "a0.1_static_s1",
+      "sec": 304.026887178421,
+      "final_acc": 0.9491
+    },
+    {
+      "run": "a0.1_static_s2",
+      "sec": 309.44492840766907,
+      "final_acc": 0.9433
+    },
+    {
+      "run": "a0.1_static_s3",
+      "sec": 317.5293927192688,
+      "final_acc": 0.9336
+    },
+    {
+      "run": "a0.1_static_s4",
+      "sec": 318.63627195358276,
+      "final_acc": 0.8932
+    }
+  ]
+}
