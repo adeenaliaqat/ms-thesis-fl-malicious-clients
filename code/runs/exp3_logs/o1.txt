@@ -1,0 +1,3 @@
+a0.1_static_s4 1052s
+a0.1_static_s5 1383s
+a0.1_static_s6 1232s

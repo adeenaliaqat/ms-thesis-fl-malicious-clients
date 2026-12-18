@@ -1,0 +1,3 @@
+a100_switch_s4 1232s
+a100_switch_s5 1437s
+a100_switch_s6 1200s

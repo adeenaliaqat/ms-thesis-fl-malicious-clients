@@ -1,0 +1,3 @@
+a1_switch_s3 1380s
+a1_switch_s4 1147s
+a1_switch_s5 1292s
