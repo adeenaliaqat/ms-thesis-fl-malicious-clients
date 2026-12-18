@@ -1,0 +1,17 @@
+# raw per-round update matrices (about 9 GB); hosted outside Git, see data/DATA.md and data_manifest.csv
+*.npz
+# datasets downloaded by torchvision
+code/data/
+# caches and models rebuilt by scripts
+*.pkl
+*.joblib
+__pycache__/
+*.pyc
+# stdout/stderr scratch and local logs
+*.err
+*_stdout.txt
+*_stderr.txt
+code/runs/*.log
+# temporary build files
+docs/_*
+~$*
