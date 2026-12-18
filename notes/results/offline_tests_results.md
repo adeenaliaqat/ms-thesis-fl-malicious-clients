@@ -1,6 +1,6 @@
 # Offline tests on the 76 existing logs (run 2026-12-17 night)
 
-Source files: `code/runs/results/tests5to8_results.md` (Tests 6-9), `code/runs/results/transfer_results.md`, `code/runs/results/change_detection_results.md`. All offline, leave-one-seed-out, MNIST logs from the v2 attack design (30% attackers, 4 types). Not yet significance-tested except where stated. The overnight batch (about 1,000 jobs) will add larger and more varied data; re-run these on it in the morning.
+Source files: `results/tests5to8_results.md` (Tests 6-9), `results/transfer_results.md`, `results/change_detection_results.md`. All offline, leave-one-seed-out, MNIST logs from the v2 attack design (30% attackers, 4 types). Not yet significance-tested except where stated. The overnight batch (about 1,000 jobs) will add larger and more varied data; re-run these on it in the morning.
 
 ## Test 6: persistence rule (flag only after k consecutive rounds), equal 5% false-accusation target, alpha 0.1, 10 seeds
 | k | recall | label-flip recall | macro-F1 | median delay (rounds) |

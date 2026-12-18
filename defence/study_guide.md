@@ -91,6 +91,6 @@ Also know: Krum, FoolsGold, FLTrust, FLAME, SafeFL, FedGT, WaSA (unsupervised, n
 ## 10. How to prepare, concretely
 - Explain sections 1 to 3 aloud without notes, twice.
 - Draw, from memory, the pipeline: client updates -> features -> random forest -> class probabilities -> abstain/flag -> human review.
-- Open `code/detector.py` and `code/fl/features.py` and explain each line; run `python detector.py audit` on the demo model and read the report.
+- Open `src/detector.py` and `src/fl/features.py` and explain each line; run `python detector.py audit` on the demo model and read the report.
 - Be able to say, for any number in the synopsis, how it was produced and which file holds it.
 - Ask your supervisor which citation style and page limit apply.

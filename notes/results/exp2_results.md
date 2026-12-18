@@ -1,6 +1,6 @@
 # Experiment 2 results (closed loop, harder attacks, soft-binary control)
 
-Full tables: `code/runs/results/closed2_final.md`. Reproduce with `code/run_exp2.ps1`, then `analyze_closed2b.py` (about 1 h 20 min on this laptop with all runs in parallel).
+Full tables: `results/closed2_final.md`. Reproduce with `src/run_closed_loop_pilot2.ps1`, then `closed_loop_pilot2_final.py` (about 1 h 20 min on this laptop with all runs in parallel).
 
 Setup: MNIST, 20 clients, 20 rounds, 30% attackers (6 of 20) that all change type after round 10. Attacks: sign flip, noise, label flip on the class the attacker holds most, and a colluding stealth pair (honest mean shifted by 1 std against its sign). Five-class attributor retrained on 16 open-loop logs (seeds 0-3); closed-loop seeds 10-13; 4 seeds; alpha 0.1 and 100.
 
