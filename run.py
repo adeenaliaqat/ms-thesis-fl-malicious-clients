@@ -69,8 +69,8 @@ def demo():
     model = "data/cache/demo_model.joblib"
     run(["src/detector/detector.py", "train", "--logs", "data/logs/logs_grid", "--out", model, "--exclude-seed", "0"])
     run(["src/detector/detector.py", "audit", "--updates", "data/logs/logs_grid/mnist_a0.1_f0.2_switch_s0.npz", "--truth", "data/logs/logs_grid/mnist_a0.1_f0.2_switch_s0.csv",
-         "--model", model, "--out", "results/demo_report.csv"])
-    print("\nPer-client, per-round report: results/demo_report.csv")
+         "--model", model, "--out", "results/detector/demo_report.csv"])
+    print("\nPer-client, per-round report: results/detector/demo_report.csv")
 
 
 CMDS = {"version": version, "check": check, "test": test, "simulate": simulate, "analysis": analysis, "demo": demo}
