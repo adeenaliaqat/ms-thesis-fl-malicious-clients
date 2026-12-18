@@ -1,0 +1,8 @@
+* text=auto
+*.npz binary
+*.docx binary
+*.pdf binary
+*.pptx binary
+*.png binary
+*.joblib binary
+*.pkl binary

@@ -15,5 +15,6 @@ __pycache__/
 *_stderr.txt
 results/analysis_verify/
 results/analysis_repro/
-docs/_*
+docs/**/_*
 ~$*
+results/_*

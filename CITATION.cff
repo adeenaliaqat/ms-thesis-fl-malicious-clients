@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "A Federated Learning Framework for Multi-Class Detection and Classification of Malicious Clients in Distributed Networks"
+type: software
+authors:
+  - family-names: "Ali"
+    given-names: "Adeena"
+version: 0.1.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/adeenaliaqat/ms-thesis-fl-malicious-clients"
+abstract: "Simulator, experiments and a prototype detector that audits logged federated-learning updates to identify the attack type of malicious clients, with calibrated abstention and false-accusation analysis."
