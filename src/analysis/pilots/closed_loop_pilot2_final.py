@@ -55,5 +55,5 @@ for alpha in sorted(df.alpha.unique()):
         names = {"1": "sign", "2": "noise", "3": "labelflip", "4": "stealth"}
         md.append(f"{c} attacker rounds caught by true type: " + ", ".join(f"{names[t]} {v[1]/max(v[0],1):.2f}" for t, v in sorted(agg.items())))
     md.append("")
-(root / "results/closed2_final.md").write_text("\n".join(md))
+(root / "results/pilots/closed2_final.md").write_text("\n".join(md))
 print("\n".join(md))

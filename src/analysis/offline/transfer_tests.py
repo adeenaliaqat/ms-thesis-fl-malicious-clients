@@ -58,7 +58,7 @@ for s in TEST_SEEDS:
                 continue
             rows.append(dict(train=name, test_alpha=at, seed=s, **metrics(fit(tr), te)))
 H = pd.DataFrame(rows)
-H.to_csv(root / "results/transfer_heterogeneity_folds.csv", index=False)
+H.to_csv(root / "results/offline/transfer_heterogeneity_folds.csv", index=False)
 
 
 def ms(x):
@@ -82,10 +82,10 @@ for s in TEST_SEEDS:
                 te = df[(df.alpha == at) & (df.seed == s) & (df.schedule == test_sched)]
                 rows.append(dict(alpha=at, train_schedule=train_sched, test_schedule=test_sched, seed=s, **metrics(rf, te)))
 S = pd.DataFrame(rows)
-S.to_csv(root / "results/transfer_schedule_folds.csv", index=False)
+S.to_csv(root / "results/offline/transfer_schedule_folds.csv", index=False)
 for at in (0.1, 0.5):
     for metric in ("macro_f1", "benign_fpr", "labelflip_recall"):
         t = S[S.alpha == at].pivot_table(index="train_schedule", columns="test_schedule", values=metric, aggfunc=ms)
         md += [f"## Schedule generalisation, alpha {at:g}: {metric}", t.to_markdown(), ""]
-(root / "results/transfer_results.md").write_text("\n".join(md))
+(root / "results/offline/transfer_results.md").write_text("\n".join(md))
 print("\n".join(md))

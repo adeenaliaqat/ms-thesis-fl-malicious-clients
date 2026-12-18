@@ -1,5 +1,5 @@
 """Waits until 07:00 (local), runs all analyses on whatever data exists, then waits for the overnight batch to finish and runs them again.
-Status: results/schedule_status.txt"""
+Status: results/overnight/schedule_status.txt"""
 import ctypes
 import datetime as dt
 import subprocess
@@ -8,7 +8,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-STATUS = ROOT / "results/schedule_status.txt"
+STATUS = ROOT / "results/overnight/schedule_status.txt"
 
 
 def say(msg):

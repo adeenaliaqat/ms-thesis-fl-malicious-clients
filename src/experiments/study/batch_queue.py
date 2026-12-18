@@ -44,7 +44,7 @@ def job(tier, name, args, done, env=None):
 
 
 jobs = []
-jobs.append(job("0_analysis", "tests5to8", ["src/analysis/offline/persistence_threshold_tests.py"], "results/tests5to8_results.md"))
+jobs.append(job("0_analysis", "tests5to8", ["src/analysis/offline/persistence_threshold_tests.py"], "results/offline/tests5to8_results.md"))
 
 for al in (0.1, 100):                                              # tier 1: feasibility at the synopsis scale (40 clients, 40 rounds)
     for sc in ("static", "switch"):

@@ -68,5 +68,5 @@ for alpha in sorted(df.alpha.unique()):
         md.append(f"{c}: share of attacker rounds excluded or down-weighted by true type: " +
                   ", ".join(f"{TYPES[t]} {v[1]/max(v[0],1):.2f} (n={v[0]})" for t, v in sorted(agg.items())))
     md.append("")
-(root / "results/closed2_results.md").write_text("\n".join(md))
+(root / "results/pilots/closed2_results.md").write_text("\n".join(md))
 print("\n".join(md))

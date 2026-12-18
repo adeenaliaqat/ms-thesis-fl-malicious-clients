@@ -85,7 +85,7 @@ for dname, cols in DESIGNS.items():
                 fpr, rec_, _ = rates(yt, Pte[mt], cl, t)
                 curves.setdefault((dname, alpha), []).append((t, fpr, rec_))
 R = pd.DataFrame(rows)
-R.to_csv(root / "results/abstention_folds.csv", index=False)
+R.to_csv(root / "results/offline/abstention_folds.csv", index=False)
 
 
 def ms(x):
@@ -149,7 +149,7 @@ O = pd.DataFrame(osr).groupby(["alpha", "withheld"]).agg(n=("n", "sum"), accused
                                                         routed_to_unknown=("routed_to_unknown", "mean"),
                                                         silently_benign=("silently_benign", "mean")).round(3).reset_index()
 md += ["## Open set: one attack type withheld from training (5% target, single+decayed)", O.to_markdown(index=False), ""]
-(root / "results/abstention_results.md").write_text("\n".join(md))
+(root / "results/offline/abstention_results.md").write_text("\n".join(md))
 print("\n".join(md))
 
 fig, ax = plt.subplots(1, 2, figsize=(9, 3.3), sharey=True)
@@ -161,4 +161,4 @@ for i, alpha in enumerate(sorted(df.alpha.unique())):
     ax[i].set_title(f"alpha = {alpha:g}", fontsize=9); ax[i].set_xlabel("benign false-accusation rate"); ax[i].grid(alpha=.3)
     ax[i].set_xlim(0, 0.4)
 ax[0].set_ylabel("attacker recall"); ax[0].legend(fontsize=7)
-fig.tight_layout(); fig.savefig(root / "results/abstention_curve.png", dpi=200)
+fig.tight_layout(); fig.savefig(root / "results/offline/abstention_curve.png", dpi=200)

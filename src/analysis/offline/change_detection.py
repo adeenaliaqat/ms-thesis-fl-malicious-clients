@@ -82,7 +82,7 @@ for s in range(5):
                              delay_median=float(np.nanmedian(delays)) if delays and not np.all(np.isnan(delays)) else np.nan,
                              never_recovered=float(np.mean(np.isnan(delays))) if delays else np.nan))
 D = pd.DataFrame(rows)
-D.to_csv(root / "results/change_detection_folds.csv", index=False)
+D.to_csv(root / "results/offline/change_detection_folds.csv", index=False)
 
 
 def ms(x):
@@ -96,5 +96,5 @@ for alpha in ALPHAS:
                                                    benign_fpr=("benign_fpr", ms), median_delay_rounds=("delay_median", ms),
                                                    never_recovered=("never_recovered", ms)).reindex(DESIGNS).reset_index()
     md += [f"## alpha = {alpha:g}", t.to_markdown(index=False), ""]
-(root / "results/change_detection_results.md").write_text("\n".join(md))
+(root / "results/offline/change_detection_results.md").write_text("\n".join(md))
 print("\n".join(md))

@@ -32,5 +32,5 @@ for n, P in [(20, 18_378), (100, 18_378), (100, 1_000_000), (1000, 1_000_000)]:
                      total_sec=round(tf + tp, 3)))
 R = pd.DataFrame(rows)
 print(R.to_markdown(index=False))
-R.to_csv(root / "results/detector_cost.csv", index=False)
+R.to_csv(root / "results/offline/detector_cost.csv", index=False)
 # context: wall time of one FL round of the pilot (20 clients) was about 16 s on one CPU thread

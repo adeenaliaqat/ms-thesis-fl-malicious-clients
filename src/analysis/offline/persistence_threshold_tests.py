@@ -26,7 +26,7 @@ from fl.features import FEATURES
 
 root = Path(__file__).resolve().parents[3]
 TAG = os.environ.get("OUT_TAG", "")
-OUTD = root / os.environ.get("OUT_DIR", "results")
+OUTD = root / os.environ.get("OUT_DIR", "results/offline")
 OUTD.mkdir(parents=True, exist_ok=True)
 RFJ = int(os.environ.get("RF_JOBS", "6"))
 R_ = 20

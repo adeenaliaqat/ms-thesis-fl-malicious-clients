@@ -45,7 +45,7 @@ for f in sorted(glob.glob(str(ROOT / "data/logs/logs_grid/*s0.npz"))):
                      typed=(pred[y > 0] == y[y > 0]).mean(),
                      client_tp=int((fl & at).sum()), client_fp=int((fl & ~at).sum()), client_fn=int((~fl & at).sum())))
 R_ = pd.DataFrame(rows)
-R_.to_csv(ROOT / "results/detector_check_runs.csv", index=False)
+R_.to_csv(ROOT / "results/detector/detector_check_runs.csv", index=False)
 g = R_.groupby("alpha").agg(honest_accused=("honest_accused", "mean"), caught=("caught", "mean"), typed=("typed", "mean"),
                             tp=("client_tp", "sum"), fp=("client_fp", "sum"), fn=("client_fn", "sum"))
 print(g.round(3).to_string())
