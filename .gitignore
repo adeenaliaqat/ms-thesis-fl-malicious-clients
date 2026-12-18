@@ -15,3 +15,8 @@ code/runs/*.log
 # temporary build files
 docs/_*
 ~$*
+
+# verification and scratch output
+code/runs/_*
+code/runs/analysis_verify/
+code/runs/analysis_repro/
