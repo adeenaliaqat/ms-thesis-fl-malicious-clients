@@ -27,7 +27,7 @@ def slide(title, bullets, notes=""):
 t = prs.slides.add_slide(prs.slide_layouts[0])
 t.shapes.title.text = "A Federated Learning Framework for Multi-Class Detection and Classification of Malicious Clients in Distributed Networks"
 t.shapes.title.text_frame.paragraphs[0].font.size = Pt(32)
-t.placeholders[1].text = "Adeena Ali (70189155)\nMS Data Science, The University of Lahore\nSupervisor: Mubashar Siddique\nThesis synopsis defence, December 2026"
+t.placeholders[1].text = "Adeena Ali (70189155)\nMS Data Science, The University of Lahore\nSupervisor: Dr. Mubbashar Saddique\nThesis synopsis defence, December 2026"
 
 slide("The problem", [
     "Federated learning shares model updates, not data",

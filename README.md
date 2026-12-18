@@ -1,6 +1,6 @@
 # A Federated Learning Framework for Multi-Class Detection and Classification of Malicious Clients in Distributed Networks
 
-MS Data Science thesis synopsis and research code (Adeena Ali, 70189155, The University of Lahore; supervisor Mubashar Siddique). Version 0.1.0 (see `CHANGELOG.md`; `src/version.py`).
+MS Data Science thesis synopsis and research code (Adeena Ali, 70189155, The University of Lahore; supervisor Dr. Mubbashar Saddique). Version 0.1.0 (see `CHANGELOG.md`; `src/version.py`).
 
 **Question.** In federated learning the server sees only model updates. Can it say *which kind of attack* a client is performing, how often does it wrongly accuse honest clients with unusual data ("bad versus different"), what happens when attackers switch strategy, and can calibrated abstention control the false accusations?
 
