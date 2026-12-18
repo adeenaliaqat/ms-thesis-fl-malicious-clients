@@ -9,7 +9,7 @@ import pandas as pd
 from detector import features_from_updates
 
 ROOT = Path(__file__).resolve().parents[1]
-rf = joblib.load(ROOT / "runs/demo_model.joblib")
+rf = joblib.load(ROOT / "runs/cache/demo_model.joblib")
 cls = np.array(rf.classes_)
 for d in ["logs_fmnist", "logs_strength", "logs_samples", "logs_fedsize", "logs_large"]:
     rows = []

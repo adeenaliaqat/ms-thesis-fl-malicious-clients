@@ -5,7 +5,7 @@ import an_common as C
 
 F = C.load("logs_fmnist")
 if F is None:
-    C.no_data("fmnist_results.md", "runs/logs_fmnist")
+    C.no_data("fmnist_results.md", "runs/logs/logs_fmnist")
     raise SystemExit(0)
 M = C.load("logs_grid")
 M = M[M.frac == 0.3] if M is not None else None

@@ -1,6 +1,6 @@
 """Analyse pilot logs: compare history designs for attack attribution (leave-one-seed-out).
 
-python analyze_pilot.py --runs runs/pilot --out runs/pilot_results
+python analyze_pilot.py --runs runs/logs/pilot --out runs/results/pilot_results
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -20,8 +20,8 @@ from sklearn.metrics import f1_score
 from fl.features import FEATURES
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--runs", default="runs/pilot")
-ap.add_argument("--out", default="runs/pilot_results")
+ap.add_argument("--runs", default="runs/logs/pilot")
+ap.add_argument("--out", default="runs/results/pilot_results")
 ap.add_argument("--rounds", type=int, default=20)
 a = ap.parse_args()
 root = Path(__file__).resolve().parents[2]

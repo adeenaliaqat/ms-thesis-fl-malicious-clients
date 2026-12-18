@@ -15,8 +15,8 @@ from sklearn.metrics import f1_score
 from fl.features import FEATURES
 
 ROOT = Path(__file__).resolve().parents[2]
-RUNS = ROOT / os.environ.get("RUNS_DIR", "runs")
-OUT = ROOT / os.environ.get("OUT_DIR", "runs/analysis")
+RUNS = ROOT / os.environ.get("RUNS_DIR", "runs/logs")
+OUT = ROOT / os.environ.get("OUT_DIR", "runs/results/analysis")
 OUT.mkdir(parents=True, exist_ok=True)
 EMA = [f"ema_{f}" for f in FEATURES]
 COLS = FEATURES + EMA

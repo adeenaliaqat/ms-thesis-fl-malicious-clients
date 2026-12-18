@@ -1,6 +1,6 @@
 # Detector check and stress audits (MNIST-trained demo model, seed 0 held out)
 
-Model: `runs/demo_model.joblib`, trained on the MNIST grid without seed 0, base features, abstain below 0.5, review flag if accused in 2 of the last 3 rounds and in more than half the rounds.
+Model: `runs/cache/demo_model.joblib`, trained on the MNIST grid without seed 0, base features, abstain below 0.5, review flag if accused in 2 of the last 3 rounds and in more than half the rounds.
 
 ## Correctness
 Feature parity between the CLI (computed from saved raw updates) and the logged CSV features: max absolute difference 0.0015 (float16 storage). The CLI path is faithful.

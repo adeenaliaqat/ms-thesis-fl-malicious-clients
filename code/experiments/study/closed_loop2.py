@@ -32,7 +32,7 @@ ap.add_argument("--rounds", type=int, default=20)
 ap.add_argument("--local_epochs", type=int, default=2)
 ap.add_argument("--samples", type=int, default=600)
 ap.add_argument("--lf_weight", type=float, default=0.25)
-ap.add_argument("--out", default="runs/closed2")
+ap.add_argument("--out", default="runs/logs/closed2")
 a = ap.parse_args()
 root = Path(__file__).resolve().parents[2]
 out = root / a.out
@@ -41,7 +41,7 @@ out.mkdir(parents=True, exist_ok=True)
 cols = FEATURES + [f"ema_{f}" for f in FEATURES]
 rf5 = rf2 = None
 if a.condition in ("binary", "binary_soft", "classaware"):
-    tr = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs2/*.csv")))], ignore_index=True)
+    tr = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs/logs2/*.csv")))], ignore_index=True)
     tr = tr.sort_values(["alpha", "schedule", "seed", "client", "round"])
     g = tr.groupby(["alpha", "schedule", "seed", "client"])
     for f in FEATURES:

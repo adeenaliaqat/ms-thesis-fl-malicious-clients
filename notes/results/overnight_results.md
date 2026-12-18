@@ -1,6 +1,6 @@
 # Overnight large study: results and corrections (2026-12-18)
 
-1,006 jobs, 11.95 h, 0 failures. Source tables: `code/runs/analysis_final/` (closed-loop, persistence, significance) and `code/runs/analysis_final_v2/` (grid, Fashion-MNIST, sweeps, large scale re-run with corrected macro-F1). Raw updates for every log run are saved as `.npz` next to the CSV, so new features can be computed without re-running training. Detectors: random forest on single-round + decayed features; leave-one-seed-out. Macro-F1 is averaged over attack classes present in the run. Paired Wilcoxon tests are uncorrected; many comparisons.
+1,006 jobs, 11.95 h, 0 failures. Source tables: `code/runs/results/analysis_final/` (closed-loop, persistence, significance) and `code/runs/results/analysis_final_v2/` (grid, Fashion-MNIST, sweeps, large scale re-run with corrected macro-F1). Raw updates for every log run are saved as `.npz` next to the CSV, so new features can be computed without re-running training. Detectors: random forest on single-round + decayed features; leave-one-seed-out. Macro-F1 is averaged over attack classes present in the run. Paired Wilcoxon tests are uncorrected; many comparisons.
 
 ## Corrections to earlier statements (be ready to say these)
 1. **"About half of class-aware's gain over hard exclusion is just a graded response" (Test 3, 4 seeds): wrong.** With 18 seeds, soft binary is not better than hard binary (-0.003, p = 0.93).

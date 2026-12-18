@@ -15,10 +15,10 @@ from feature_exp import NEW, new_feats
 from fl.features import FEATURES
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "runs/analysis_final_v2"
-tr = pd.read_pickle(ROOT / "runs/feature_exp_cache.pkl")
+OUT = ROOT / "runs/results/analysis_final_v2"
+tr = pd.read_pickle(ROOT / "runs/cache/feature_exp_cache.pkl")
 rows = []
-for f in sorted(glob.glob(str(ROOT / "runs/logs_fmnist/*.npz"))):
+for f in sorted(glob.glob(str(ROOT / "runs/logs/logs_fmnist/*.npz"))):
     c = pd.read_csv(f[:-4] + ".csv").sort_values(["round", "client"]).reset_index(drop=True)
     nf = new_feats(np.load(f)["updates"].astype(np.float32))
     for j, n in enumerate(NEW):

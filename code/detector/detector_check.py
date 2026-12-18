@@ -13,9 +13,9 @@ from detector import NAMES, features_from_updates
 from fl.features import FEATURES
 
 ROOT = Path(__file__).resolve().parents[1]
-rf = joblib.load(ROOT / "runs/demo_model.joblib")
+rf = joblib.load(ROOT / "runs/cache/demo_model.joblib")
 
-f0 = sorted(glob.glob(str(ROOT / "runs/logs_grid/*s0.npz")))[0]
+f0 = sorted(glob.glob(str(ROOT / "runs/logs/logs_grid/*s0.npz")))[0]
 c = pd.read_csv(f0[:-4] + ".csv").sort_values(["round", "client"])
 F = features_from_updates(np.load(f0)["updates"])
 got = F[c["round"].values - 1, c["client"].values][:, :6]
@@ -24,7 +24,7 @@ err = np.abs(got - want).max(0)
 print("feature parity (max abs diff per feature, float16 storage):", np.round(err, 4))
 
 rows = []
-for f in sorted(glob.glob(str(ROOT / "runs/logs_grid/*s0.npz"))):
+for f in sorted(glob.glob(str(ROOT / "runs/logs/logs_grid/*s0.npz"))):
     c = pd.read_csv(f[:-4] + ".csv").sort_values(["round", "client"])
     R, N = int(c["round"].max()), int(c.client.max()) + 1
     F = features_from_updates(np.load(f)["updates"])
@@ -45,7 +45,7 @@ for f in sorted(glob.glob(str(ROOT / "runs/logs_grid/*s0.npz"))):
                      typed=(pred[y > 0] == y[y > 0]).mean(),
                      client_tp=int((fl & at).sum()), client_fp=int((fl & ~at).sum()), client_fn=int((~fl & at).sum())))
 R_ = pd.DataFrame(rows)
-R_.to_csv(ROOT / "runs/detector_check_runs.csv", index=False)
+R_.to_csv(ROOT / "runs/results/detector_check_runs.csv", index=False)
 g = R_.groupby("alpha").agg(honest_accused=("honest_accused", "mean"), caught=("caught", "mean"), typed=("typed", "mean"),
                             tp=("client_tp", "sum"), fp=("client_fp", "sum"), fn=("client_fn", "sum"))
 print(g.round(3).to_string())

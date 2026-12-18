@@ -1,7 +1,7 @@
 """Level 1 detector prototype: offline audit of logged federated updates.
 
 Usage:
-  python detector.py train  --logs runs/logs_grid --out model.joblib [--exclude-seed 0]
+  python detector.py train  --logs runs/logs/logs_grid --out model.joblib [--exclude-seed 0]
   python detector.py audit  --updates run.npz --model model.joblib --out report.csv [--truth run.csv] [--abstain 0.5]
 
 The detector only sees the update matrices (rounds x clients x parameters). It never blocks anyone:

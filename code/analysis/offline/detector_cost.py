@@ -15,7 +15,7 @@ from fl import features as F
 from fl.features import FEATURES
 
 root = Path(__file__).resolve().parents[2]
-tr = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs2/*.csv")))], ignore_index=True)
+tr = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs/logs2/*.csv")))], ignore_index=True)
 cols = FEATURES
 rf = RandomForestClassifier(n_estimators=200, min_samples_leaf=3, random_state=0, n_jobs=1).fit(tr[cols].values, tr.label.values)
 torch.manual_seed(0)
@@ -32,5 +32,5 @@ for n, P in [(20, 18_378), (100, 18_378), (100, 1_000_000), (1000, 1_000_000)]:
                      total_sec=round(tf + tp, 3)))
 R = pd.DataFrame(rows)
 print(R.to_markdown(index=False))
-R.to_csv(root / "runs/detector_cost.csv", index=False)
+R.to_csv(root / "runs/results/detector_cost.csv", index=False)
 # context: wall time of one FL round of the pilot (20 clients) was about 16 s on one CPU thread

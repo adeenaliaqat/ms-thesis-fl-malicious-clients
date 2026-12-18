@@ -49,24 +49,24 @@ def simulate():
 
 
 def analysis():
-    env = {**__import__("os").environ, "RUNS_DIR": "runs", "OUT_DIR": "runs/analysis_repro", "RF_JOBS": "2", "PYTHONIOENCODING": "utf-8"}
+    env = {**__import__("os").environ, "RUNS_DIR": "runs/logs", "OUT_DIR": "runs/results/analysis_repro", "RF_JOBS": "2", "PYTHONIOENCODING": "utf-8"}
     for s in ["analysis/study/an_closed.py", "analysis/study/an_grid.py"]:
         print("$", PY, s, flush=True)
         r = subprocess.run([PY, "-W", "ignore", s], cwd=CODE, env=env)
         if r.returncode:
             sys.exit(r.returncode)
-    print("\nResults written to code/runs/analysis_repro (closed_results.md, grid_results.md). Compare with code/runs/analysis_final_v2.")
+    print("\nResults written to code/runs/results/analysis_repro (closed_results.md, grid_results.md). Compare with code/runs/results/analysis_final_v2.")
 
 
 def demo():
-    grid = CODE / "runs/logs_grid"
+    grid = CODE / "runs/logs/logs_grid"
     if not list(grid.glob("*.npz")):
-        sys.exit("Raw update files not found. Download them (link in code/runs/DATA.md) into code/runs/logs_grid, then run again.")
-    model = "runs/demo_model.joblib"
-    run(["detector/detector.py", "train", "--logs", "runs/logs_grid", "--out", model, "--exclude-seed", "0"])
-    run(["detector/detector.py", "audit", "--updates", "runs/logs_grid/mnist_a0.1_f0.2_switch_s0.npz", "--truth", "runs/logs_grid/mnist_a0.1_f0.2_switch_s0.csv",
-         "--model", model, "--out", "runs/demo_report.csv"])
-    print("\nPer-client, per-round report: code/runs/demo_report.csv")
+        sys.exit("Raw update files not found. Download them (link in code/runs/DATA.md) into code/runs/logs/logs_grid, then run again.")
+    model = "runs/cache/demo_model.joblib"
+    run(["detector/detector.py", "train", "--logs", "runs/logs/logs_grid", "--out", model, "--exclude-seed", "0"])
+    run(["detector/detector.py", "audit", "--updates", "runs/logs/logs_grid/mnist_a0.1_f0.2_switch_s0.npz", "--truth", "runs/logs/logs_grid/mnist_a0.1_f0.2_switch_s0.csv",
+         "--model", model, "--out", "runs/results/demo_report.csv"])
+    print("\nPer-client, per-round report: code/runs/results/demo_report.csv")
 
 
 CMDS = {"check": check, "test": test, "simulate": simulate, "analysis": analysis, "demo": demo}

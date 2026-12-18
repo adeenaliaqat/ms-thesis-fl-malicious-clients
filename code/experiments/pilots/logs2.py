@@ -28,7 +28,7 @@ ap.add_argument("--rounds", type=int, default=20)
 ap.add_argument("--local_epochs", type=int, default=2)
 ap.add_argument("--samples", type=int, default=600)
 ap.add_argument("--frac", type=float, default=0.3)
-ap.add_argument("--out", default="runs/logs2")
+ap.add_argument("--out", default="runs/logs/logs2")
 a = ap.parse_args()
 root = Path(__file__).resolve().parents[2]
 out = root / a.out

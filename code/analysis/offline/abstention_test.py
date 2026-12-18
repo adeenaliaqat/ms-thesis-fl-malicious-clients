@@ -1,4 +1,4 @@
-"""RQ3 pilot: calibrated abstention. Offline, on runs/logs2 (16 open-loop runs, 4 seeds x 2 alphas x 2 schedules).
+"""RQ3 pilot: calibrated abstention. Offline, on runs/logs/logs2 (16 open-loop runs, 4 seeds x 2 alphas x 2 schedules).
 
 For each held-out test seed s: train on two seeds, choose the abstention threshold tau on a third (calibration) seed so that the
 benign false-accusation rate is <= target, evaluate on seed s. A client is accused of an attack iff the predicted class is an
@@ -22,7 +22,7 @@ from sklearn.metrics import f1_score
 from fl.features import FEATURES
 
 root = Path(__file__).resolve().parents[2]
-df = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs2/*.csv")))], ignore_index=True)
+df = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs/logs2/*.csv")))], ignore_index=True)
 df = df.sort_values(["alpha", "schedule", "seed", "client", "round"]).reset_index(drop=True)
 g = df.groupby(["alpha", "schedule", "seed", "client"])
 EMA = [f"ema_{f}" for f in FEATURES]
@@ -85,7 +85,7 @@ for dname, cols in DESIGNS.items():
                 fpr, rec_, _ = rates(yt, Pte[mt], cl, t)
                 curves.setdefault((dname, alpha), []).append((t, fpr, rec_))
 R = pd.DataFrame(rows)
-R.to_csv(root / "runs/abstention_folds.csv", index=False)
+R.to_csv(root / "runs/results/abstention_folds.csv", index=False)
 
 
 def ms(x):
@@ -149,7 +149,7 @@ O = pd.DataFrame(osr).groupby(["alpha", "withheld"]).agg(n=("n", "sum"), accused
                                                         routed_to_unknown=("routed_to_unknown", "mean"),
                                                         silently_benign=("silently_benign", "mean")).round(3).reset_index()
 md += ["## Open set: one attack type withheld from training (5% target, single+decayed)", O.to_markdown(index=False), ""]
-(root / "runs/abstention_results.md").write_text("\n".join(md))
+(root / "runs/results/abstention_results.md").write_text("\n".join(md))
 print("\n".join(md))
 
 fig, ax = plt.subplots(1, 2, figsize=(9, 3.3), sharey=True)
@@ -161,4 +161,4 @@ for i, alpha in enumerate(sorted(df.alpha.unique())):
     ax[i].set_title(f"alpha = {alpha:g}", fontsize=9); ax[i].set_xlabel("benign false-accusation rate"); ax[i].grid(alpha=.3)
     ax[i].set_xlim(0, 0.4)
 ax[0].set_ylabel("attacker recall"); ax[0].legend(fontsize=7)
-fig.tight_layout(); fig.savefig(root / "runs/abstention_curve.png", dpi=200)
+fig.tight_layout(); fig.savefig(root / "runs/results/abstention_curve.png", dpi=200)

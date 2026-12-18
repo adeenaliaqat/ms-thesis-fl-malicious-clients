@@ -14,9 +14,9 @@ from feature_exp import NEW, new_feats
 from fl.features import FEATURES
 
 ROOT = Path(__file__).resolve().parents[2]
-tr = pd.read_pickle(ROOT / "runs/feature_exp_cache.pkl")
+tr = pd.read_pickle(ROOT / "runs/cache/feature_exp_cache.pkl")
 rows = []
-for f in sorted(glob.glob(str(ROOT / "runs/logs_fmnist/*.npz"))):
+for f in sorted(glob.glob(str(ROOT / "runs/logs/logs_fmnist/*.npz"))):
     c = pd.read_csv(f[:-4] + ".csv").sort_values(["round", "client"]).reset_index(drop=True)
     nf = new_feats(np.load(f)["updates"].astype(np.float32))
     for j, n in enumerate(NEW):
@@ -40,5 +40,5 @@ for name, cols in sets.items():
         y, p = d.label.values, d.pred.values
         out.append(f"| {name} | {a} | {f1_score(y, p, labels=sorted(set(y.tolist())), average='macro', zero_division=0):.3f} | "
                    f"{(p[y == 0] > 0).mean():.3f} | {(p[y > 0] > 0).mean():.3f} | {(p[y == 3] > 0).mean():.3f} |")
-(ROOT / "runs/analysis_final_v2/fmnist_peer_transfer.md").write_text("\n".join(out))
+(ROOT / "runs/results/analysis_final_v2/fmnist_peer_transfer.md").write_text("\n".join(out))
 print("\n".join(out))

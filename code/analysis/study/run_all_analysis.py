@@ -1,6 +1,6 @@
 """Run every analysis on whatever data exists and write a combined summary.
 
-python run_all_analysis.py <out_dir_relative_to_code>      e.g. runs/analysis_morning
+python run_all_analysis.py <out_dir_relative_to_code>      e.g. runs/results/analysis_morning
 """
 import os
 import subprocess
@@ -9,7 +9,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-out = sys.argv[1] if len(sys.argv) > 1 else "runs/analysis"
+out = sys.argv[1] if len(sys.argv) > 1 else "runs/results/analysis"
 (ROOT / out).mkdir(parents=True, exist_ok=True)
 env = dict(os.environ, OUT_DIR=out, RF_JOBS=os.environ.get("RF_JOBS", "2"), OMP_NUM_THREADS="2")
 steps = [("closed-loop at scale", ["analysis/study/an_closed.py"]), ("MNIST grid", ["analysis/study/an_grid.py"]), ("Fashion-MNIST", ["analysis/study/an_fmnist.py"]),
@@ -20,7 +20,7 @@ for title, args in steps:
     t0 = time.time()
     e = dict(env)
     if args[0] == "analysis/offline/tests5to8.py":
-        e.update(LOG_DIRS="runs/logs_grid" if not os.environ.get("RUNS_DIR") else os.environ["RUNS_DIR"] + "/logs_grid", OUT_TAG="_grid", FRAC="0.3")
+        e.update(LOG_DIRS="runs/logs/logs_grid" if not os.environ.get("RUNS_DIR") else os.environ["RUNS_DIR"] + "/logs_grid", OUT_TAG="_grid", FRAC="0.3")
     r = subprocess.run([sys.executable] + args, cwd=str(ROOT), env=e, capture_output=True, text=True)
     status = "ok" if r.returncode == 0 else f"FAILED (exit {r.returncode})"
     report.append(f"- {title}: {status} in {time.time()-t0:.0f}s")

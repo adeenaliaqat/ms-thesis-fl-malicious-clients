@@ -44,14 +44,14 @@ def job(tier, name, args, done, env=None):
 
 
 jobs = []
-jobs.append(job("0_analysis", "tests5to8", ["analysis/offline/tests5to8.py"], "runs/tests5to8_results.md"))
+jobs.append(job("0_analysis", "tests5to8", ["analysis/offline/tests5to8.py"], "runs/results/tests5to8_results.md"))
 
 for al in (0.1, 100):                                              # tier 1: feasibility at the synopsis scale (40 clients, 40 rounds)
     for sc in ("static", "switch"):
         jobs.append(job("1_large_scale", f"large_a{al:g}_{sc}",
                         ["experiments/study/logs3.py", "--dataset", "mnist", "--alpha", str(al), "--frac", "0.15", "--schedule", sc, "--seed", "0",
-                         "--clients", "40", "--rounds", "40", "--local_epochs", "4", "--samples", "1500", "--out", "runs/logs_large"],
-                        f"runs/logs_large/mnist_a{al:g}_f0.15_{sc}_s0.csv"))
+                         "--clients", "40", "--rounds", "40", "--local_epochs", "4", "--samples", "1500", "--out", "runs/logs/logs_large"],
+                        f"runs/logs/logs_large/mnist_a{al:g}_f0.15_{sc}_s0.csv"))
 
 CONDS = ["clean", "none", "median", "binary", "binary_soft", "classaware", "oracle"]
 
@@ -61,8 +61,8 @@ def closed(tier, seeds):
         for al in (0.1, 0.5, 100):
             for c in CONDS:
                 jobs.append(job(tier, f"closed_{c}_a{al:g}_s{sd}",
-                                ["experiments/study/closed_loop2.py", "--condition", c, "--alpha", str(al), "--seeds", str(sd), "--out", "runs/closed3"],
-                                f"runs/closed3/{c}_a{al:g}_s{sd}.json"))
+                                ["experiments/study/closed_loop2.py", "--condition", c, "--alpha", str(al), "--seeds", str(sd), "--out", "runs/logs/closed3"],
+                                f"runs/logs/closed3/{c}_a{al:g}_s{sd}.json"))
 
 
 def grid(tier, seeds, fashion):
@@ -72,7 +72,7 @@ def grid(tier, seeds, fashion):
                 for fr in (0.1, 0.2, 0.3):
                     jobs.append(job(tier, f"grid_a{al:g}_f{fr:g}_{sc}_s{sd}",
                                     ["experiments/study/logs3.py", "--dataset", "mnist", "--alpha", str(al), "--frac", str(fr), "--schedule", sc, "--seed", str(sd),
-                                     "--out", "runs/logs_grid"], f"runs/logs_grid/mnist_a{al:g}_f{fr:g}_{sc}_s{sd}.csv"))
+                                     "--out", "runs/logs/logs_grid"], f"runs/logs/logs_grid/mnist_a{al:g}_f{fr:g}_{sc}_s{sd}.csv"))
                 if fashion and True:
                     pass
         if fashion:
@@ -80,7 +80,7 @@ def grid(tier, seeds, fashion):
                 for sc in ("static", "switch", "alternate"):
                     jobs.append(job(tier, f"fmnist_a{al:g}_{sc}_s{sd}",
                                     ["experiments/study/logs3.py", "--dataset", "fmnist", "--alpha", str(al), "--frac", "0.3", "--schedule", sc, "--seed", str(sd),
-                                     "--out", "runs/logs_fmnist"], f"runs/logs_fmnist/fmnist_a{al:g}_f0.3_{sc}_s{sd}.csv"))
+                                     "--out", "runs/logs/logs_fmnist"], f"runs/logs/logs_fmnist/fmnist_a{al:g}_f0.3_{sc}_s{sd}.csv"))
 
 
 def strength(tier, seeds):
@@ -89,8 +89,8 @@ def strength(tier, seeds):
             for s in (0.25, 0.5, 2.0):
                 jobs.append(job(tier, f"strength_a{al:g}_x{s:g}_s{sd}",
                                 ["experiments/study/logs3.py", "--dataset", "mnist", "--alpha", str(al), "--frac", "0.3", "--schedule", "switch", "--seed", str(sd),
-                                 "--noise_mult", str(2.0 * s), "--stealth_z", str(1.0 * s), "--tag", f"x{s:g}", "--out", "runs/logs_strength"],
-                                f"runs/logs_strength/mnist_a{al:g}_f0.3_switch_s{sd}_x{s:g}.csv"))
+                                 "--noise_mult", str(2.0 * s), "--stealth_z", str(1.0 * s), "--tag", f"x{s:g}", "--out", "runs/logs/logs_strength"],
+                                f"runs/logs/logs_strength/mnist_a{al:g}_f0.3_switch_s{sd}_x{s:g}.csv"))
 
 
 def samples(tier, seeds):
@@ -99,8 +99,8 @@ def samples(tier, seeds):
             for n in (200, 1500):
                 jobs.append(job(tier, f"samples_a{al:g}_n{n}_s{sd}",
                                 ["experiments/study/logs3.py", "--dataset", "mnist", "--alpha", str(al), "--frac", "0.3", "--schedule", "switch", "--seed", str(sd),
-                                 "--samples", str(n), "--tag", f"n{n}", "--out", "runs/logs_samples"],
-                                f"runs/logs_samples/mnist_a{al:g}_f0.3_switch_s{sd}_n{n}.csv"))
+                                 "--samples", str(n), "--tag", f"n{n}", "--out", "runs/logs/logs_samples"],
+                                f"runs/logs/logs_samples/mnist_a{al:g}_f0.3_switch_s{sd}_n{n}.csv"))
 
 
 def fedsize(tier, seeds):
@@ -109,8 +109,8 @@ def fedsize(tier, seeds):
             for nc, fr in ((10, 0.2), (40, 0.15)):
                 jobs.append(job(tier, f"fedsize_a{al:g}_c{nc}_s{sd}",
                                 ["experiments/study/logs3.py", "--dataset", "mnist", "--alpha", str(al), "--frac", str(fr), "--schedule", "switch", "--seed", str(sd),
-                                 "--clients", str(nc), "--tag", f"c{nc}", "--out", "runs/logs_fedsize"],
-                                f"runs/logs_fedsize/mnist_a{al:g}_f{fr:g}_switch_s{sd}_c{nc}.csv"))
+                                 "--clients", str(nc), "--tag", f"c{nc}", "--out", "runs/logs/logs_fedsize"],
+                                f"runs/logs/logs_fedsize/mnist_a{al:g}_f{fr:g}_switch_s{sd}_c{nc}.csv"))
 
 
 closed("2_closed_seeds20-29", range(20, 30))

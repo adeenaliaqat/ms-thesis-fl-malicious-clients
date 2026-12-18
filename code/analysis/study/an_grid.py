@@ -7,7 +7,7 @@ df = load = None
 from an_common import load as _load
 df = _load("logs_grid")
 if df is None:
-    no_data("grid_results.md", "runs/logs_grid")
+    no_data("grid_results.md", "runs/logs/logs_grid")
     raise SystemExit(0)
 seeds = sorted(df.seed.unique())
 test_seeds = seeds[::max(1, len(seeds) // 6)][:6]

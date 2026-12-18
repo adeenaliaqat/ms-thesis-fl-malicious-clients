@@ -5,8 +5,8 @@ Research prototype. It reads logged federated updates, never blocks anyone, and 
 Run from the `code/` folder, or use `python run.py demo` from the repository root.
 
 ```
-python detector/detector.py train --logs runs/logs_grid --out runs/demo_model.joblib --exclude-seed 0
-python detector/detector.py audit --updates runs/logs_grid/mnist_a0.1_f0.2_switch_s0.npz --truth runs/logs_grid/mnist_a0.1_f0.2_switch_s0.csv --model runs/demo_model.joblib --out runs/demo_report.csv
+python detector/detector.py train --logs runs/logs/logs_grid --out runs/cache/demo_model.joblib --exclude-seed 0
+python detector/detector.py audit --updates runs/logs/logs_grid/mnist_a0.1_f0.2_switch_s0.npz --truth runs/logs/logs_grid/mnist_a0.1_f0.2_switch_s0.csv --model runs/cache/demo_model.joblib --out runs/results/demo_report.csv
 ```
 
 `--truth` is optional and only used to score the audit. The raw `.npz` files are needed (see `code/runs/DATA.md`).

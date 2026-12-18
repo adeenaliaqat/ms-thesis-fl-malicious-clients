@@ -1,4 +1,4 @@
-"""Tests 6-9 (offline, on runs/logs2): persistence rule, threshold stability, significance, heterogeneity sweep.
+"""Tests 6-9 (offline, on runs/logs/logs2): persistence rule, threshold stability, significance, heterogeneity sweep.
 
 Folds: leave-one-seed-out; for test seed s the next two seeds (cyclic) are calibration seeds, the rest train a random forest.
 A client-round is ACCUSED when the predicted class is an attack with probability >= tau and (persistence k) the same attack class
@@ -26,11 +26,11 @@ from fl.features import FEATURES
 
 root = Path(__file__).resolve().parents[2]
 TAG = os.environ.get("OUT_TAG", "")
-OUTD = root / os.environ.get("OUT_DIR", "runs")
+OUTD = root / os.environ.get("OUT_DIR", "runs/results")
 OUTD.mkdir(parents=True, exist_ok=True)
 RFJ = int(os.environ.get("RF_JOBS", "6"))
 R_ = 20
-df = pd.concat([pd.read_csv(f).assign(file=Path(f).stem) for d_ in os.environ.get("LOG_DIRS", "runs/logs2").split(",")
+df = pd.concat([pd.read_csv(f).assign(file=Path(f).stem) for d_ in os.environ.get("LOG_DIRS", "runs/logs/logs2").split(",")
                 for f in sorted(glob.glob(str(root / d_ / "*.csv")))], ignore_index=True)
 keys = ["alpha", "schedule", "seed", "client"] + (["frac"] if "frac" in df.columns else [])
 if "frac" in df.columns:

@@ -7,8 +7,8 @@ import numpy as np
 import pandas as pd
 
 root = Path(__file__).resolve().parents[2]
-A = pd.DataFrame([json.load(open(f)) for f in sorted(glob.glob(str(root / "runs/closed2/*.json")))])
-B = pd.DataFrame([json.load(open(f)) for f in sorted(glob.glob(str(root / "runs/closed2b/*.json")))])
+A = pd.DataFrame([json.load(open(f)) for f in sorted(glob.glob(str(root / "runs/logs/closed2/*.json")))])
+B = pd.DataFrame([json.load(open(f)) for f in sorted(glob.glob(str(root / "runs/logs/closed2b/*.json")))])
 A["benign_excl_or_down_rate"] = np.where(A.condition == "binary", A.benign_excl_rate, np.where(A.condition == "oracle", 0.0, np.nan))
 df = pd.concat([A[~A.condition.isin(["classaware"])], B], ignore_index=True)   # classaware from the re-run (has honest down-weight rate)
 order = ["clean", "none", "median", "binary", "binary_soft", "classaware", "oracle"]
@@ -55,5 +55,5 @@ for alpha in sorted(df.alpha.unique()):
         names = {"1": "sign", "2": "noise", "3": "labelflip", "4": "stealth"}
         md.append(f"{c} attacker rounds caught by true type: " + ", ".join(f"{names[t]} {v[1]/max(v[0],1):.2f}" for t, v in sorted(agg.items())))
     md.append("")
-(root / "runs/closed2_final.md").write_text("\n".join(md))
+(root / "runs/results/closed2_final.md").write_text("\n".join(md))
 print("\n".join(md))

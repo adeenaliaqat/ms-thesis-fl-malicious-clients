@@ -18,5 +18,5 @@ docs/_*
 
 # verification and scratch output
 code/runs/_*
-code/runs/analysis_verify/
-code/runs/analysis_repro/
+code/runs/results/analysis_verify/
+code/runs/results/analysis_repro/

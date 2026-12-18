@@ -7,7 +7,7 @@ import an_common as C
 
 L = C.load("logs_large")
 if L is None:
-    C.no_data("large_results.md", "runs/logs_large")
+    C.no_data("large_results.md", "runs/logs/logs_large")
     raise SystemExit(0)
 meta = []
 for f in sorted((C.RUNS / "logs_large").glob("*.json")):

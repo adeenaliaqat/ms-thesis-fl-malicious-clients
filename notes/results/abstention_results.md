@@ -1,6 +1,6 @@
 # Calibrated abstention pilot (RQ3): results
 
-Offline on the 16 open-loop logs (`code/runs/logs2`): 4 seeds x alpha {0.1, 100} x {static, switch}, 4 attack types (sign flip, noise, label flip on held class, colluding stealth pair), 30% attackers. 4 folds: train on 2 seeds, choose the abstention threshold on a 3rd (calibration) seed so that benign false-accusation rate is at most the target, test on the 4th. Reproduce: `python abstention_test.py` in `code/` (under a minute). Full tables: `code/runs/abstention_results.md`.
+Offline on the 16 open-loop logs (`code/runs/logs/logs2`): 4 seeds x alpha {0.1, 100} x {static, switch}, 4 attack types (sign flip, noise, label flip on held class, colluding stealth pair), 30% attackers. 4 folds: train on 2 seeds, choose the abstention threshold on a 3rd (calibration) seed so that benign false-accusation rate is at most the target, test on the 4th. Reproduce: `python abstention_test.py` in `code/` (under a minute). Full tables: `code/runs/results/abstention_results.md`.
 
 Accusation rule: accused iff predicted class is an attack and its probability >= tau; otherwise not accused.
 

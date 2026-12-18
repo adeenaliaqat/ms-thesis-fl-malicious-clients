@@ -15,7 +15,7 @@ from fl.features import FEATURES
 import joblib
 
 ROOT = Path(__file__).resolve().parents[2]
-rf = joblib.load(ROOT / "runs/demo_model.joblib")
+rf = joblib.load(ROOT / "runs/cache/demo_model.joblib")
 df = load("logs_fedsize")
 print(df.columns.tolist()[:25])
 print(df.groupby(["alpha"]).size())
@@ -31,4 +31,4 @@ for (n, a), g in df.groupby(["n_clients", "alpha"]):
 print("feature means by federation size, benign vs attack types (alpha 100):")
 t = df[df.alpha == 100].groupby(["n_clients", "label"])[FEATURES].mean().round(3)
 print(t.to_string())
-Path(ROOT / "runs/analysis_final_v2/fedsize_diagnosis.md").write_text("\n".join(out) + "\n" + t.to_string())
+Path(ROOT / "runs/results/analysis_final_v2/fedsize_diagnosis.md").write_text("\n".join(out) + "\n" + t.to_string())

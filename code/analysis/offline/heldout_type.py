@@ -12,7 +12,7 @@ from sklearn.model_selection import GroupKFold
 from fl.features import FEATURES
 
 ROOT = Path(__file__).resolve().parents[2]
-df = pd.read_pickle(ROOT / "runs/feature_exp_cache.pkl")
+df = pd.read_pickle(ROOT / "runs/cache/feature_exp_cache.pkl")
 cols = FEATURES + ["ema_" + f for f in FEATURES]
 names = {1: "sign flip", 2: "noise", 3: "label flip", 4: "stealth"}
 rows = []
@@ -43,5 +43,5 @@ g = R.groupby(["held", "alpha"]).mean(numeric_only=True).drop(columns="seed_fold
 L = ["# Leave-one-attack-type-out (detector never saw the held-out type in training; grouped 5-fold CV by seed, MNIST grid)", "",
      "flagged_as_attack: predicted as ANY attack class; called_benign: missed; _06/_08: also counts 'unknown' when top probability < 0.6 / 0.8 (with the benign false-flag rate under the same rule).", "",
      g.to_markdown()]
-(ROOT / "runs/analysis_final_v2/heldout_attack_type.md").write_text("\n".join(L), encoding="utf8")
+(ROOT / "runs/results/analysis_final_v2/heldout_attack_type.md").write_text("\n".join(L), encoding="utf8")
 print("\n".join(L))

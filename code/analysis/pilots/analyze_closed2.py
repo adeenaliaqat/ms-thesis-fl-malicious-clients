@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 root = Path(__file__).resolve().parents[2]
-R = [json.load(open(f)) for f in sorted(glob.glob(str(root / "runs/closed2/*.json")))]
+R = [json.load(open(f)) for f in sorted(glob.glob(str(root / "runs/logs/closed2/*.json")))]
 df = pd.DataFrame(R)
 order = ["clean", "none", "median", "binary", "classaware", "oracle"]
 TYPES = {"1": "sign_flip", "2": "noise", "3": "label_flip", "4": "stealth"}
@@ -68,5 +68,5 @@ for alpha in sorted(df.alpha.unique()):
         md.append(f"{c}: share of attacker rounds excluded or down-weighted by true type: " +
                   ", ".join(f"{TYPES[t]} {v[1]/max(v[0],1):.2f} (n={v[0]})" for t, v in sorted(agg.items())))
     md.append("")
-(root / "runs/closed2_results.md").write_text("\n".join(md))
+(root / "runs/results/closed2_results.md").write_text("\n".join(md))
 print("\n".join(md))

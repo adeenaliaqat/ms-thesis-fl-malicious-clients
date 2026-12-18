@@ -13,7 +13,7 @@ from sklearn.metrics import f1_score
 from fl.features import FEATURES
 
 root = Path(__file__).resolve().parents[2]
-df = pd.read_csv(root / "runs/pilot_results/pilot_predictions.csv")
+df = pd.read_csv(root / "runs/results/pilot_results/pilot_predictions.csv")
 df = df[~((df.label == 3) & (df.lf_flipped == 0))].reset_index(drop=True)
 VIEWS = ["B1 single-round", "short window (3)", "B2 cumulative", "P decayed (0.7)"]
 cols = {v: [f"{v}|{f}" for f in FEATURES] for v in VIEWS}
@@ -49,6 +49,6 @@ for alpha in sorted(df.alpha.unique()):
             rows.append(dict(alpha=alpha, segment=seg, design=v, macro_f1=f"{np.mean(f):.3f} ± {np.std(f):.3f}",
                              benign_fpr=f"{np.mean(p):.3f} ± {np.std(p):.3f}"))
 R = pd.DataFrame(rows)
-R.to_csv(root / "runs/pilot_results/pilot_table_effective_labelflip_only.csv", index=False)
+R.to_csv(root / "runs/results/pilot_results/pilot_table_effective_labelflip_only.csv", index=False)
 print(R[R.alpha == 0.1].to_markdown(index=False))
 print("rows kept:", len(df))

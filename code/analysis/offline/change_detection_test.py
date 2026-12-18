@@ -1,4 +1,4 @@
-"""Change-detection test on runs/logs2 (switch schedule): does an adaptive history that resets when a client's behaviour shifts
+"""Change-detection test on runs/logs/logs2 (switch schedule): does an adaptive history that resets when a client's behaviour shifts
 recover faster after an attack switch than single-round, short-window, cumulative or fixed-decay histories?
 
 Adaptive design: per client, standardise features; CUSUM statistic s_t = max(0, s_{t-1} + mean|z_t - ema_{t-1}| - k);
@@ -20,7 +20,7 @@ from sklearn.metrics import f1_score
 from fl.features import FEATURES
 
 root = Path(__file__).resolve().parents[2]
-df = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs2/*.csv")))], ignore_index=True)
+df = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs/logs2/*.csv")))], ignore_index=True)
 keys = ["alpha", "schedule", "seed", "client"]
 df = df.sort_values(keys + ["round"]).reset_index(drop=True)
 R = 20
@@ -82,7 +82,7 @@ for s in range(5):
                              delay_median=float(np.nanmedian(delays)) if delays and not np.all(np.isnan(delays)) else np.nan,
                              never_recovered=float(np.mean(np.isnan(delays))) if delays else np.nan))
 D = pd.DataFrame(rows)
-D.to_csv(root / "runs/change_detection_folds.csv", index=False)
+D.to_csv(root / "runs/results/change_detection_folds.csv", index=False)
 
 
 def ms(x):
@@ -96,5 +96,5 @@ for alpha in ALPHAS:
                                                    benign_fpr=("benign_fpr", ms), median_delay_rounds=("delay_median", ms),
                                                    never_recovered=("never_recovered", ms)).reindex(DESIGNS).reset_index()
     md += [f"## alpha = {alpha:g}", t.to_markdown(index=False), ""]
-(root / "runs/change_detection_results.md").write_text("\n".join(md))
+(root / "runs/results/change_detection_results.md").write_text("\n".join(md))
 print("\n".join(md))

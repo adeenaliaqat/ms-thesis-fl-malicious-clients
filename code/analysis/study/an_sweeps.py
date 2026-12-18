@@ -9,7 +9,7 @@ import an_common as C
 M = C.load("logs_grid")
 md = ["# Sweeps (detector trained on the standard MNIST grid, leave-one-seed-out)", ""]
 if M is None:
-    C.no_data("sweeps_results.md", "runs/logs_grid (needed as the baseline detector)")
+    C.no_data("sweeps_results.md", "runs/logs/logs_grid (needed as the baseline detector)")
     raise SystemExit(0)
 base = M[(M.frac == 0.3) & (M.schedule == "switch")]
 

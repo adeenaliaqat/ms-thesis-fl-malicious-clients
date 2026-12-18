@@ -1,7 +1,7 @@
 """Pilot: log per-client per-round update features under static and switching attackers.
 
 python pilot_run.py --alphas 100 0.1 --schedules static switch --seeds 0 1 2 3 4
-Writes runs/pilot/<alpha>_<schedule>_s<seed>.csv and runs/pilot/summary.json
+Writes runs/logs/pilot/<alpha>_<schedule>_s<seed>.csv and runs/logs/pilot/summary.json
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -30,7 +30,7 @@ ap.add_argument("--rounds", type=int, default=20)
 ap.add_argument("--local_epochs", type=int, default=2)
 ap.add_argument("--samples", type=int, default=600)
 ap.add_argument("--frac", type=float, default=0.2)
-ap.add_argument("--out", default="runs/pilot")
+ap.add_argument("--out", default="runs/logs/pilot")
 a = ap.parse_args()
 
 root = Path(__file__).resolve().parents[2]

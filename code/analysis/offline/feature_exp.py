@@ -18,7 +18,7 @@ from sklearn.model_selection import GroupKFold
 from fl.features import FEATURES
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "runs" / "analysis_final_v2"
+OUT = ROOT / "runs" / "results" / "analysis_final_v2"
 SL = {"c1": slice(0, 416), "c2": slice(416, 13248), "fcw": slice(13248, 18368)}
 NEW = ["l_c1", "l_c2", "l_fcw", "knn3", "cos_mean", "hist_cos", "fcrow_min", "fcrow_std", "fcb_cos"]
 
@@ -54,7 +54,7 @@ def new_feats(U):
 
 def build():
     rows = []
-    for f in sorted(glob.glob(str(ROOT / "runs/logs_grid/*.npz"))):
+    for f in sorted(glob.glob(str(ROOT / "runs/logs/logs_grid/*.npz"))):
         c = pd.read_csv(f[:-4] + ".csv")
         U = np.load(f)["updates"].astype(np.float32)
         nf = new_feats(U)
@@ -73,7 +73,7 @@ def build():
 
 
 def main():
-    cache = ROOT / "runs" / "feature_exp_cache.pkl"
+    cache = ROOT / "runs" / "cache" / "feature_exp_cache.pkl"
     df = pd.read_pickle(cache) if cache.exists() else build()
     if not cache.exists():
         df.to_pickle(cache)

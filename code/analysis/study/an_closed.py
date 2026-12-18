@@ -1,4 +1,4 @@
-"""Closed-loop mitigation at scale (runs/closed3): accuracy, targeted harm, honest clients affected, paired tests."""
+"""Closed-loop mitigation at scale (runs/logs/closed3): accuracy, targeted harm, honest clients affected, paired tests."""
 import glob
 import json
 
@@ -10,7 +10,7 @@ import an_common as C
 
 files = sorted(glob.glob(str(C.RUNS / "closed3/*.json")))
 if not files:
-    C.no_data("closed_results.md", "runs/closed3")
+    C.no_data("closed_results.md", "runs/logs/closed3")
     raise SystemExit(0)
 A = pd.DataFrame([json.load(open(f)) for f in files])
 if "benign_excl_or_down_rate" not in A:

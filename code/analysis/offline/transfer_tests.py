@@ -1,4 +1,4 @@
-"""Offline transfer tests on runs/logs2 (leave-one-seed-out; test seeds 0-4).
+"""Offline transfer tests on runs/logs/logs2 (leave-one-seed-out; test seeds 0-4).
 
 (1) heterogeneity transfer: train on one set of Dirichlet alphas, test on each alpha
 (2) schedule generalisation: train on static / switch / both, test on static and switch (alpha 0.1 and 0.5)
@@ -19,7 +19,7 @@ from sklearn.metrics import f1_score
 from fl.features import FEATURES
 
 root = Path(__file__).resolve().parents[2]
-df = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs2/*.csv")))], ignore_index=True)
+df = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(root / "runs/logs/logs2/*.csv")))], ignore_index=True)
 keys = ["alpha", "schedule", "seed", "client"]
 df = df.sort_values(keys + ["round"]).reset_index(drop=True)
 g = df.groupby(keys)
@@ -58,7 +58,7 @@ for s in TEST_SEEDS:
                 continue
             rows.append(dict(train=name, test_alpha=at, seed=s, **metrics(fit(tr), te)))
 H = pd.DataFrame(rows)
-H.to_csv(root / "runs/transfer_heterogeneity_folds.csv", index=False)
+H.to_csv(root / "runs/results/transfer_heterogeneity_folds.csv", index=False)
 
 
 def ms(x):
@@ -82,10 +82,10 @@ for s in TEST_SEEDS:
                 te = df[(df.alpha == at) & (df.seed == s) & (df.schedule == test_sched)]
                 rows.append(dict(alpha=at, train_schedule=train_sched, test_schedule=test_sched, seed=s, **metrics(rf, te)))
 S = pd.DataFrame(rows)
-S.to_csv(root / "runs/transfer_schedule_folds.csv", index=False)
+S.to_csv(root / "runs/results/transfer_schedule_folds.csv", index=False)
 for at in (0.1, 0.5):
     for metric in ("macro_f1", "benign_fpr", "labelflip_recall"):
         t = S[S.alpha == at].pivot_table(index="train_schedule", columns="test_schedule", values=metric, aggfunc=ms)
         md += [f"## Schedule generalisation, alpha {at:g}: {metric}", t.to_markdown(), ""]
-(root / "runs/transfer_results.md").write_text("\n".join(md))
+(root / "runs/results/transfer_results.md").write_text("\n".join(md))
 print("\n".join(md))

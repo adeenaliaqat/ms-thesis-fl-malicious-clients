@@ -11,7 +11,7 @@
 | 3.4.7 | "Expected difficulty and ceiling effects" ladder | Pilot confirmed a ceiling at near-IID |
 | 3.6 (new) | Preliminary pilot study: setup, feasibility timing, Table 3.1, Figure 3.1, four findings, limits | Own evidence for a proposal defence |
 
-Pilot numbers come from `code/runs/pilot_results/` (pilot_table.csv, pilot_delay.csv, pilot_labelflip_effect.csv, pilot_table_effective_labelflip_only.csv, pilot_switch_f1.png). Reproduce with `python pilot_run.py` then `python analyze_pilot.py` and `python sens_effective_lf.py` in `code/` (about 26 minutes on this laptop).
+Pilot numbers come from `code/runs/results/pilot_results/` (pilot_table.csv, pilot_delay.csv, pilot_labelflip_effect.csv, pilot_table_effective_labelflip_only.csv, pilot_switch_f1.png). Reproduce with `python pilot_run.py` then `python analyze_pilot.py` and `python sens_effective_lf.py` in `code/` (about 26 minutes on this laptop).
 
 
 ## Round 2 changes (improved framing)
