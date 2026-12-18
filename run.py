@@ -43,14 +43,14 @@ def test():
 
 def simulate():
     out = "runs/_simulate_demo"
-    run(["experiments/logs3.py", "--dataset", "mnist", "--alpha", "0.5", "--frac", "0.3", "--schedule", "switch", "--seed", "99",
+    run(["experiments/study/logs3.py", "--dataset", "mnist", "--alpha", "0.5", "--frac", "0.3", "--schedule", "switch", "--seed", "99",
          "--clients", "8", "--rounds", "4", "--samples", "200", "--local_epochs", "1", "--out", out])
     print(f"\nWrote logs to code/{out} (CSV features, JSON summary, NPZ raw updates).")
 
 
 def analysis():
     env = {**__import__("os").environ, "RUNS_DIR": "runs", "OUT_DIR": "runs/analysis_repro", "RF_JOBS": "2", "PYTHONIOENCODING": "utf-8"}
-    for s in ["analysis/an_closed.py", "analysis/an_grid.py"]:
+    for s in ["analysis/study/an_closed.py", "analysis/study/an_grid.py"]:
         print("$", PY, s, flush=True)
         r = subprocess.run([PY, "-W", "ignore", s], cwd=CODE, env=env)
         if r.returncode:
