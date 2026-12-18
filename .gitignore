@@ -1,22 +1,19 @@
-# raw per-round update matrices (about 9 GB); hosted outside Git, see data/DATA.md and data_manifest.csv
+# raw per-round update matrices (about 9 GB); hosted on Google Drive, see data/DATA.md and data/data_manifest.csv
 *.npz
-# datasets downloaded by torchvision
-code/data/
-# caches and models rebuilt by scripts
+# downloaded datasets and derived caches
+data/MNIST/
+data/FashionMNIST/
+data/cache/
+data/_*
 *.pkl
 *.joblib
 __pycache__/
 *.pyc
-# stdout/stderr scratch and local logs
+# scratch output
 *.err
 *_stdout.txt
 *_stderr.txt
-code/runs/*.log
-# temporary build files
+results/analysis_verify/
+results/analysis_repro/
 docs/_*
 ~$*
-
-# verification and scratch output
-code/runs/_*
-code/runs/results/analysis_verify/
-code/runs/results/analysis_repro/
