@@ -41,7 +41,7 @@ In-domain macro-F1 0.861, honest accused 9.3%, label-flip 0.49. MNIST -> Fashion
 About 58 min per run with six in parallel on six cores; final accuracy 0.973-0.990. Detector trained at 20 clients / 20 rounds: alpha 0.1 macro-F1 0.87-0.90, honest accused 4-5%; alpha 100 macro-F1 0.79-0.81, honest accused 7-8% (late rounds unseen in training). Feasible at full size; train detectors on logs of the same scale.
 
 ## Earlier offline tests (76 logs, still valid)
-Heterogeneity transfer, schedule generalisation and CUSUM reset: see `notes/offline_tests_results.md`. Not yet re-run on the large grid.
+Heterogeneity transfer, schedule generalisation and CUSUM reset: see `notes/results/offline_tests_results.md`. Not yet re-run on the large grid.
 
 ## What this means for the thesis
 - Strong, replicated: heterogeneity is the main difficulty; label flipping is the hardest and is the cost of controlling false accusations; detectors must be matched to heterogeneity, scale and attack strength; switching must be in training data.

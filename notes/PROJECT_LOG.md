@@ -51,7 +51,7 @@ otes/questions_answered.md.
 - Runner: `code/overnight.py` (resumable; re-run it to continue). Status: `code/runs/overnight/status.txt`. Per-job logs: `code/runs/overnight/logs/`.
 - 1,006 jobs, 6 workers, stops launching at 12.5 h (about noon). Tiers: 1 large scale (40 clients, 40 rounds), 2 closed-loop x 7 conditions x 3 alphas x 10 seeds (`runs/closed3`), 3 MNIST grid + Fashion-MNIST seeds 0-4 (`runs/logs_grid`, `runs/logs_fmnist`), 4 attack-strength sweep (`runs/logs_strength`), 5 samples-per-client sweep (`runs/logs_samples`), 6 federation-size sweep (`runs/logs_fedsize`), 7-10 extra seeds. Raw updates are saved as `.npz` next to each log.
 - Morning to-do: read status; write analysis for tiers 1-6 (new scripts needed for closed3, grid, fmnist, strength, samples, fedsize); re-run `tests5to8.py`, `transfer_tests.py`, `change_detection_test.py` on the larger data; update synopsis (v8) and defence prep with all results including nulls.
-- Offline results already in hand: `notes/offline_tests_results.md`.
+- Offline results already in hand: `notes/results/offline_tests_results.md`.
 
 
 - 2026-12-18: Overnight batch finished (1,006/1,006 jobs, 0 failed). Results: 
