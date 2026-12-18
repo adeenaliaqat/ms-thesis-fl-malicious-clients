@@ -1,59 +1,62 @@
-﻿# Thesis tracker
+# A Federated Learning Framework for Multi-Class Detection and Classification of Malicious Clients in Distributed Networks
 
-Title: A Federated Learning Framework for Multi-Class Detection and Classification of Malicious Clients in Distributed Networks
-Student: Adeena Ali, 70189155 | Supervisor: to be confirmed
+MS Data Science thesis synopsis and research code (Adeena Ali, 70189155, The University of Lahore; supervisor Mubashar Siddique).
 
-| Folder | Contents |
+**Question.** In federated learning the server sees only model updates. Can it say *which kind of attack* a client is performing, how often does it wrongly accuse honest clients with unusual data ("bad versus different"), what happens when attackers switch strategy, and can calibrated abstention control the false accusations?
+
+This repository holds the synopsis, a simulator, the experiments and their results, a prototype detector that audits logged updates, and the defence material. Everything is a simulation study at laptop scale; the network-traffic benchmark (N-BaIoT) is planned, not run.
+
+## Quick start
+
+```
+pip install -r requirements.txt
+python run.py check       # Python and packages
+python run.py test        # attack-library unit checks, no data needed
+python run.py simulate    # tiny federated simulation, about 10 s
+python run.py analysis    # re-run closed-loop and grid analyses from the CSV/JSON logs in Git
+python run.py demo        # train and audit the detector (needs the raw .npz files, see below)
+```
+
+Tested with Python 3.11, CPU-only PyTorch. No GPU is needed. A 20-client, 20-round simulation takes about 5 CPU-minutes; `python run.py simulate` uses a much smaller setting.
+
+## Layout
+
+| Path | Contents |
 |---|---|
-| `docs/` | Original synopsis and roadmap, and **`MS_Thesis_Synopsis_v8.docx`** (current), earlier versions kept |
-| `notes/` | `questions_answered.md` (study notes), `idea_v3.md` (core idea), `v3_changes.md`, `v2_changes.md`, `synopsis_review.md` |
-| `defence/` | `defence_prep.md` (pitch, 31 Q&A, 7-day plan) |
-| `literature/` | `search_log.md` (template, to be filled) |
-| `code/` | FL simulator, attack library with unit checks, feature logger, pilot scripts; `runs/pilot_results` tables and figure |
+| `docs/` | Synopsis: `MS_Thesis_Synopsis.docx` (final), `.pdf`, `.html`; the supervisor roadmap |
+| `defence/` | Slides, preparation notes, study guide |
+| `notes/` | Result notes for each experiment, `PROJECT_LOG.md` (decisions and status) |
+| `literature/` | Search log, candidate lists, related-work summary |
+| `code/fl/` | Simulator package: data partitioning, model, attacks, features, FedAvg loop |
+| `code/experiments/` | Scripts that generate runs: pilots, closed loop, grid and sweeps (`logs3.py`), overnight queue |
+| `code/analysis/` | Analysis and statistics scripts and the offline experiments |
+| `code/detector/` | Prototype detector: `detector.py` (train, audit), checks and stress tests; see its README |
+| `code/tests/` | Unit checks for the attack library |
+| `code/tools/` | Literature search and verification, synopsis PDF build, slide build |
+| `code/runs/` | Run logs (CSV/JSON in Git) and result tables; raw updates are not in Git |
+| `run.py` | Single entry point (above) |
 
-## Status
+## Data
 
-- [x] Synopsis and roadmap read; review written
-- [x] Defence Q&A drafted (incl. pilot questions)
-- [x] v2 synopsis: title block, contribution statement, nature of the gap, threat model, label-flip validity, difficulty ladder, pilot section 3.6
-- [x] Pilot run (20 runs) and analysed; attack unit checks pass
-- [x] Round 2 improvements in v2: RQ5 (mitigation), RQ6 (identifiability), reworded H2, new H4/H5, stealthy attack, baseline B4, trade-off analysis, N-BaIoT planned
-- [ ] Week-1 check: can N-BaIoT be downloaded and processed on this laptop?
-- [ ] Supervisor name
-- [ ] Systematic literature search logged
-- [ ] Read TMRGNN, MUD-HoG, Ma et al. future-work sections (quote them)
-- [ ] Decide whether to reword H2 (pilot does not support it as written)
-- [ ] Update abstract with one line about the pilot (optional)
-- [ ] Defence slides, mock defence
+The 627 raw update files (`.npz`, about 9 GB) are not in Git. See `code/runs/DATA.md` for the download link, checksums (`data_manifest.csv`) and how to regenerate them. The CSV and JSON logs next to them are in Git and are enough for the feature-based analyses.
 
-## Decisions log
+## Reproducing the main results
 
-- 2026-12-17: Coding was paused, then a small pilot was approved to give real feasibility numbers and own findings.
-- 2026-12-17: Pilot finding: label-flip with a fixed source class is ineffective for most attackers at alpha 0.1; main study will pick the source class per attacker.
+| Result | How |
+|---|---|
+| Attack unit checks | `python run.py test` |
+| Closed-loop mitigation, 18 seeds | `python run.py analysis` (`closed_results.md`) |
+| Full MNIST grid, 15 seeds | `python run.py analysis` (`grid_results.md`) |
+| All analyses | `python code/analysis/run_all_analysis.py runs/analysis_all` from inside `code/` |
+| Detector audit | `python run.py demo` |
+| Peer features, held-out attack types, significance | `code/analysis/feature_exp.py`, `heldout_type.py`, `significance_final.py` (need the raw files) |
 
+Reported numbers and their sources: `notes/overnight_results.md`, `notes/significance_holm_results.md`, `notes/heldout_attack_type_results.md`.
 
-- 2026-12-17: Idea v3 approved (identifiability + calibrated abstention + utility; 4 RQs; N-BaIoT preferred with NSL-KDD fallback; stealthy attack as stretch). Synopsis rewritten as v3.
-- 2026-12-17: Closed-loop pilot run (18 runs). Result: binary and class-aware both match the oracle (0.936); attribution gave NO accuracy gain over binary; median worst (0.789). Idea reworked: do not claim accuracy benefit; compare false exclusions and targeted harm. Synopsis v4 written (docs/MS_Thesis_Synopsis_v4.docx); details in 
-otes/closed_loop_results.md.
+## Status and limits
 
-- 2026-12-17: Experiment 2 (harder attacks, soft-binary control, 4 seeds, alpha 0.1 and 100) finished. Class-aware +0.019 over hard binary, +0.011 over soft binary (4/4 seeds, not tested); soft response explains about half. Every detector flags 12-14% of honest client-rounds at alpha 0.1 (core finding). Earlier '0% honest excluded' claim was a metric error, corrected. Synopsis v5 written (docs/MS_Thesis_Synopsis_v5.docx); see 
-otes/exp2_results.md.
+Simulation only; one small CNN (18,378 parameters), four author-designed attack types, 20 clients; novelty is stated as "to our knowledge" pending a search of the paywalled databases. The detector is a research prototype that flags clients for human review and never blocks anyone.
 
-- 2026-12-17: Calibrated abstention pilot (offline, 4 folds). Abstention cut honest-accused 9.4% to 5.4% for about 9 points recall at alpha 0.1; cost falls on label flip (55% caught); unknown option does not catch withheld label flip (92% silently benign). Synopsis v6 written (docs/MS_Thesis_Synopsis_v6.docx); see 
-otes/abstention_results.md.
+## Licence
 
-- 2026-12-17: Decision: the claim 'attribution improves the global model' is dropped; mitigation is an exploratory analysis; core = identifiability, switching, false-accusation control. Detector cost measured (Test 5). Synopsis v7 (docs/MS_Thesis_Synopsis_v7.docx) adds Section 1.7 (origin, five tests, Level 1 scope) and a crypto paragraph. Study notes: 
-otes/questions_answered.md.
-
-
-
-## Overnight batch (started 2026-12-17 23:43)
-- Runner: `code/overnight.py` (resumable; re-run it to continue). Status: `code/runs/overnight/status.txt`. Per-job logs: `code/runs/overnight/logs/`.
-- 1,006 jobs, 6 workers, stops launching at 12.5 h (about noon). Tiers: 1 large scale (40 clients, 40 rounds), 2 closed-loop x 7 conditions x 3 alphas x 10 seeds (`runs/closed3`), 3 MNIST grid + Fashion-MNIST seeds 0-4 (`runs/logs_grid`, `runs/logs_fmnist`), 4 attack-strength sweep (`runs/logs_strength`), 5 samples-per-client sweep (`runs/logs_samples`), 6 federation-size sweep (`runs/logs_fedsize`), 7-10 extra seeds. Raw updates are saved as `.npz` next to each log.
-- Morning to-do: read status; write analysis for tiers 1-6 (new scripts needed for closed3, grid, fmnist, strength, samples, fedsize); re-run `tests5to8.py`, `transfer_tests.py`, `change_detection_test.py` on the larger data; update synopsis (v8) and defence prep with all results including nulls.
-- Offline results already in hand: `notes/offline_tests_results.md`.
-
-
-- 2026-12-18: Overnight batch finished (1,006/1,006 jobs, 0 failed). Results: 
-otes/overnight_results.md; analysis folders code/runs/analysis_final and code/runs/analysis_final_v2 (corrected macro-F1). Synopsis v8 written (docs/MS_Thesis_Synopsis_v8.docx). Key corrections: soft-binary 'half the gain' claim was wrong; class-aware gain is +0.008 (18 seeds); grid macro-F1 artifact fixed.
-
+Not yet chosen.
