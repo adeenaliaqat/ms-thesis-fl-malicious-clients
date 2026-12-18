@@ -23,7 +23,7 @@ Tested with Python 3.11, CPU-only PyTorch. No GPU is needed. A 20-client, 20-rou
 ## Layout
 
 ```
-README.md  LICENSE  CHANGELOG.md  CITATION.cff  run.py  requirements.txt  requirements-docs.txt
+README.md  LICENSE  CHANGELOG.md  CITATION.cff  run.py  requirements.txt
 src/                 source code
   version.py
   fl/                simulator package: data partitioning, model, attacks, features, FedAvg loop
@@ -50,8 +50,9 @@ docs/
   synopsis/          the synopsis (docx, pdf, html)
   roadmap/           supervisor roadmap
   literature/        search log, candidate lists, related-work summary
-  defence/           slides, preparation notes, study guide
-  notes/             results/ (one note per experiment), design/ (how the idea developed), study/ (study notes), PROJECT_LOG.md
+  defence/           slides, preparation notes, study guide, concepts and FAQ
+  notes/             results/ (one note per experiment), design/ (how the idea developed), PROJECT_LOG.md
+  index.md           what is where in docs/
 ```
 
 ## Data
