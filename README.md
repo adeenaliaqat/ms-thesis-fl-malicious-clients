@@ -23,7 +23,7 @@ Tested with Python 3.11, CPU-only PyTorch. No GPU is needed. A 20-client, 20-rou
 ## Layout
 
 ```
-README.md  CHANGELOG.md  run.py  requirements.txt  requirements-docs.txt
+README.md  LICENSE  CHANGELOG.md  CITATION.cff  run.py  requirements.txt  requirements-docs.txt
 src/                 source code
   version.py
   fl/                simulator package: data partitioning, model, attacks, features, FedAvg loop
@@ -35,16 +35,23 @@ src/                 source code
     study/             large-study pipeline: *_results.py, run_all.py
     offline/           offline experiments on saved logs (abstention, persistence, transfer, peer features, held-out types, significance)
   detector/          prototype detector (train, audit), audit check, stress test; see its README
-  tools/
-    literature/        literature search and citation checks
-    documents/         synopsis PDF/HTML build, slide build
 tests/               unit checks for the attack library
-data/                raw run logs (data/logs), caches; see data/DATA.md
-results/             result tables and figures; results/study holds the final large-study tables
-docs/                synopsis (docx, pdf, html) and the supervisor roadmap
-notes/               results/ (one note per experiment), design/ (how the idea developed), study/ (study notes), PROJECT_LOG.md
-defence/             slides, preparation notes, study guide
-literature/          search log, candidate lists, related-work summary
+tools/               helper scripts that are not part of the study
+  literature/        literature search and citation checks
+  documents/         synopsis PDF/HTML build, slide build
+data/                raw run logs (data/logs) and caches; see data/DATA.md
+results/             result tables and figures
+  study/             final large-study tables (the numbers quoted in the synopsis)
+  pilots/            early pilot tables and figures
+  offline/           offline experiment outputs (abstention, persistence, transfer, change detection)
+  detector/          detector audit reports
+  overnight/         batch queue status and per-job logs
+docs/
+  synopsis/          the synopsis (docx, pdf, html)
+  roadmap/           supervisor roadmap
+  literature/        search log, candidate lists, related-work summary
+  defence/           slides, preparation notes, study guide
+  notes/             results/ (one note per experiment), design/ (how the idea developed), study/ (study notes), PROJECT_LOG.md
 ```
 
 ## Data
@@ -62,7 +69,7 @@ The 627 raw update files (`.npz`, about 9 GB) are not in Git. See `data/DATA.md`
 | Detector audit | `python run.py demo` |
 | Peer features, held-out attack types, significance | `src/analysis/offline/peer_features.py`, `heldout_attack_type.py`, `significance_holm.py` (need the raw files) |
 
-Reported numbers and their sources: `notes/results/overnight_results.md`, `notes/results/significance_holm_results.md`, `notes/results/heldout_attack_type_results.md`. Result files keep the names the scripts gave them (for example `tests5to8_*` comes from `persistence_threshold_tests.py`).
+Reported numbers and their sources: `docs/notes/results/overnight_results.md`, `docs/notes/results/significance_holm_results.md`, `docs/notes/results/heldout_attack_type_results.md`. Result files keep the names the scripts gave them (for example `tests5to8_*` comes from `persistence_threshold_tests.py`).
 
 ## Status and limits
 
