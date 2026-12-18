@@ -1,0 +1,3727 @@
+[
+ {
+  "title": "Mitigating Sybils in Federated Learning Poisoning",
+  "year": "2018",
+  "url": "http://arxiv.org/abs/1808.04866v5",
+  "venue": "arXiv",
+  "abstract": "Machine learning (ML) over distributed multi-party data is required for a variety of domains. Existing approaches, such as federated learning, collect the outputs computed by a group of devices at a central aggregator and run iterative algorithms to train a globally shared model. Unfortunately, such approaches are susceptible to a variety of attacks, including model poisoning, which is made substantially worse in the presence of sybils. In this paper we first evaluate the vulnerability of federated learning to sybil-based poisoning attacks. We then describe \\emph{FoolsGold}, a novel defense to this problem that identifies poisoning sybils based on the diversity of client updates in the distributed learning process. Unlike prior work, our system does not bound the expected number of attackers, requires no auxiliary information outside of the learning process, and makes fewer assumptions about clients and their data. In our evaluation we show that FoolsGold exceeds the capabilities of existing state of the art approaches to countering sybil-based label-flipping and backdoor poisoning attacks. Our results hold for different distributions of client data, varying poisoning targets, and various sybil strategies. Code can be found at: https://github.com/DistributedML/FoolsGold",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Data Poisoning and Leakage Analysis in Federated Learning",
+  "year": "2024",
+  "url": "http://arxiv.org/abs/2409.13004v1",
+  "venue": "arXiv",
+  "abstract": "Data poisoning and leakage risks impede the massive deployment of federated learning in the real world. This chapter reveals the truths and pitfalls of understanding two dominating threats: {\\em training data privacy intrusion} and {\\em training data poisoning}. We first investigate training data privacy threat and present our observations on when and how training data may be leaked during the course of federated training. One promising defense strategy is to perturb the raw gradient update by adding some controlled randomized noise prior to sharing during each round of federated learning. We discuss the importance of determining the proper amount of randomized noise and the proper location to add such noise for effective mitigation of gradient leakage threats against training data privacy. Then we will review and compare different training data poisoning threats and analyze why and when such data poisoning induced model Trojan attacks may lead to detrimental damage on the performance of the global model. We will categorize and compare representative poisoning attacks and the effectiveness of their mitigation techniques, delivering an in-depth understanding of the negative impact of data poisoning. Finally, we demonstrate the potential of dynamic model perturbation in simultaneously ensuring privacy protection, poisoning resilience, and model performance. The chapter concludes with a discussion on additional risk factors in federated learning, including the negative impact of skewness, data and algorithmic biases, as well as misinformation in training data. Powered by empirical evidence, our analytical study offers some transformative insights into effective privacy protection and security assurance strategies in attack-resilient federated learning.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "FedCUT: Poisoning Attack Detection via Client Updates Trajectories in Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.2139/ssrn.6514557",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Attention Autoencoders with a Stochastic Aggregation Scheme for Anomaly Detection",
+  "year": "2026",
+  "url": "http://arxiv.org/abs/2608.08906v1",
+  "venue": "arXiv",
+  "abstract": "Outlier detection in decentralized data environments is a challenging task for many machine learning implementations, particularly in settings where data cannot be shared. Recently, there have been advances in federated outlier detection, some of which are based on the use of autoencoder networks. The introduction of attention mechanisms to autoencoders boosts their efficiency. However, the application of attention-based models in federated learning remains underdeveloped due to the absence of proper aggregation functions for these types of networks. In our work, we propose two novel aggregation functions tailored for attention-based autoencoders, which better preserve the learned information stored within the memory modules of these networks. We evaluated our approach on the KDDCUP10 dataset, and we showed that the proposed methods achieve up to 2.9\\% and 5.1\\% better results for F1 score and AUC ROC respectively when compared to traditional autoencoders.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Federated and Transfer Learning: A Survey on Adversaries and Defense Mechanisms",
+  "year": "2022",
+  "url": "http://arxiv.org/abs/2207.02337v1",
+  "venue": "arXiv",
+  "abstract": "The advent of federated learning has facilitated large-scale data exchange amongst machine learning models while maintaining privacy. Despite its brief history, federated learning is rapidly evolving to make wider use more practical. One of the most significant advancements in this domain is the incorporation of transfer learning into federated learning, which overcomes fundamental constraints of primary federated learning, particularly in terms of security. This chapter performs a comprehensive survey on the intersection of federated and transfer learning from a security point of view. The main goal of this study is to uncover potential vulnerabilities and defense mechanisms that might compromise the privacy and performance of systems that use federated and transfer learning.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Robust Federated Learning under Adversarial Attacks via Loss-Based Client Clustering",
+  "year": "2025",
+  "url": "http://arxiv.org/abs/2508.12672v4",
+  "venue": "arXiv",
+  "abstract": "Federated Learning (FL) enables collaborative model training across multiple clients without sharing private data. We consider FL scenarios wherein FL clients are subject to adversarial (Byzantine) attacks, while the FL server is trusted (honest) and has a trustworthy side dataset. This may correspond to, e.g., cases where the server possesses trusted data prior to federation, or to the presence of a trusted client that temporarily assumes the server role. Our approach requires only two honest participants, i.e., the server and one client, to function effectively, without prior knowledge of the number of malicious clients. Theoretical analysis demonstrates bounded optimality gaps even under strong Byzantine attacks. Experimental results show that our algorithm significantly outperforms standard and robust FL baselines such as Mean, Trimmed Mean, Median, Krum, and Multi-Krum under various attack strategies including label flipping, sign flipping, and Gaussian noise addition across MNIST, FMNIST, and CIFAR-10 benchmarks using the Flower framework.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "SRFed: Mitigating Poisoning Attacks in Privacy-Preserving Federated Learning with Heterogeneous Data",
+  "year": "2026",
+  "url": "http://arxiv.org/abs/2602.16480v1",
+  "venue": "arXiv",
+  "abstract": "Federated Learning (FL) enables collaborative model training without exposing clients' private data, and has been widely adopted in privacy-sensitive scenarios. However, FL faces two critical security threats: curious servers that may launch inference attacks to reconstruct clients' private data, and compromised clients that can launch poisoning attacks to disrupt model aggregation. Existing solutions mitigate these attacks by combining mainstream privacy-preserving techniques with defensive aggregation strategies. However, they either incur high computation and communication overhead or perform poorly under non-independent and identically distributed (Non-IID) data settings. To tackle these challenges, we propose SRFed, an efficient Byzantine-robust and privacy-preserving FL framework for Non-IID scenarios. First, we design a decentralized efficient functional encryption (DEFE) scheme to support efficient model encryption and non-interactive decryption. DEFE also eliminates third-party reliance and defends against server-side inference attacks. Second, we develop a privacy-preserving defensive model aggregation mechanism based on DEFE. This mechanism filters poisonous models under Non-IID data by layer-wise projection and clustering-based analysis. Theoretical analysis and extensive experiments show that SRFed outperforms state-of-the-art baselines in privacy protection, Byzantine robustness, and efficiency.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Backdoor Attacks on Federated Meta-Learning",
+  "year": "2020",
+  "url": "http://arxiv.org/abs/2006.07026v2",
+  "venue": "arXiv",
+  "abstract": "Federated learning allows multiple users to collaboratively train a shared classification model while preserving data privacy. This approach, where model updates are aggregated by a central server, was shown to be vulnerable to poisoning backdoor attacks: a malicious user can alter the shared model to arbitrarily classify specific inputs from a given class. In this paper, we analyze the effects of backdoor attacks on federated meta-learning, where users train a model that can be adapted to different sets of output classes using only a few examples. While the ability to adapt could, in principle, make federated learning frameworks more robust to backdoor attacks (when new training examples are benign), we find that even 1-shot~attacks can be very successful and persist after additional training. To address these vulnerabilities, we propose a defense mechanism inspired by matching networks, where the class of an input is predicted from the similarity of its features with a support set of labeled examples. By removing the decision logic from the model shared with the federation, success and persistence of backdoor attacks are greatly reduced.",
+  "queries": [
+   "Q1",
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Federated Learning Secure Model:\u00a0A Framework for Malicious Clients Detection",
+  "year": "2024",
+  "url": "https://doi.org/10.2139/ssrn.4693127",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "How to Cope with Malicious Federated Learning Clients:\u00a0 an Unsupervised Learning-Based Approach",
+  "year": "2023",
+  "url": "https://doi.org/10.2139/ssrn.4359318",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Learning to Detect Malicious Clients for Robust Federated Learning",
+  "year": "2020",
+  "url": "http://arxiv.org/abs/2002.00211v1",
+  "venue": "arXiv",
+  "abstract": "Federated learning systems are vulnerable to attacks from malicious clients. As the central server in the system cannot govern the behaviors of the clients, a rogue client may initiate an attack by sending malicious model updates to the server, so as to degrade the learning performance or enforce targeted model poisoning attacks (a.k.a. backdoor attacks). Therefore, timely detecting these malicious model updates and the underlying attackers becomes critically important. In this work, we propose a new framework for robust federated learning where the central server learns to detect and remove the malicious model updates using a powerful detection model, leading to targeted defense. We evaluate our solution in both image classification and sentiment analysis tasks with a variety of machine learning models. Experimental results show that our solution ensures robust federated learning that is resilient to both the Byzantine attacks and the targeted model poisoning attacks.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Tracing Back the Malicious Clients in Poisoning Attacks to Federated Learning",
+  "year": "2024",
+  "url": "http://arxiv.org/abs/2407.07221v2",
+  "venue": "arXiv",
+  "abstract": "Poisoning attacks compromise the training phase of federated learning (FL) such that the learned global model misclassifies attacker-chosen inputs called target inputs. Existing defenses mainly focus on protecting the training phase of FL such that the learnt global model is poison free. However, these defenses often achieve limited effectiveness when the clients' local training data is highly non-iid or the number of malicious clients is large, as confirmed in our experiments. In this work, we propose FLForensics, the first poison-forensics method for FL. FLForensics complements existing training-phase defenses. In particular, when training-phase defenses fail and a poisoned global model is deployed, FLForensics aims to trace back the malicious clients that performed the poisoning attack after a misclassified target input is identified. We theoretically show that FLForensics can accurately distinguish between benign and malicious clients under a formal definition of poisoning attack. Moreover, we empirically show the effectiveness of FLForensics at tracing back both existing and adaptive poisoning attacks on five benchmark datasets.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "WaSA: Wavelet Scattering Autoencoders for Unsupervised Offline Detection of Malicious Clients in Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/coins69995.2026.11715581",
+  "venue": "2026 IEEE International Conference on Omni Layer Intelligent Systems (COINS)",
+  "abstract": "Federated Learning (FL) enables collaborative model training without exposing raw data, yet remains vulnerable to malicious clients injecting poisoned datasets. Existing defenses are typically reactive (operating during training) or supervised (requiring prior knowledge of attack types) - assumptions that rarely hold in open-ended IoT deployments. We propose WaSA, a fully unsupervised, offline framework for malicious client detection. Before training, each client transmits a single, privacy-preserving spectral summary of its data to the server. A denoising autoencoder, trained solely on clean auxiliary data, scores clients based on their deviation from the learned benign manifold, identifying corruptions regardless of the attack type. WaSA requires no attack labels, generalizes to unseen anomalies, and introduces a Boltzmann sampling strategy for client selection that smoothly interpolates between hard exclusion and standard aggregation. Experiments on MNIST, CIFAR-10, and CIFAR-100 under diverse attack scenarios (up to 90 % malicious clients) demonstrate consistent improvements over supervised baselines and robust aggregation methods, with negligible communication overhead. Code is available at https://github.com/alelicciardi99/wavelet_autoencoders_malicious.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "FedGT: Identification of Malicious Clients in Federated Learning with Secure Aggregation",
+  "year": "2023",
+  "url": "http://arxiv.org/abs/2305.05506v3",
+  "venue": "arXiv",
+  "abstract": "We propose FedGT, a novel framework for identifying malicious clients in federated learning with secure aggregation. Inspired by group testing, the framework leverages overlapping groups of clients to identify the presence of malicious clients in the groups via a decoding operation. The clients identified as malicious are then removed from the model training, which is performed over the remaining clients. By choosing the size, number, and overlap between groups, FedGT strikes a balance between privacy and security. Specifically, the server learns the aggregated model of the clients in each group - vanilla federated learning and secure aggregation correspond to the extreme cases of FedGT with group size equal to one and the total number of clients, respectively. The effectiveness of FedGT is demonstrated through extensive experiments on the MNIST, CIFAR-10, and ISIC2019 datasets in a cross-silo setting under different data-poisoning attacks. These experiments showcase FedGT's ability to identify malicious clients, resulting in high model utility. We further show that FedGT significantly outperforms the private robust aggregation approach based on the geometric median recently proposed by Pillutla et al. in multiple settings.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Provably Secure Federated Learning against Malicious Clients",
+  "year": "2021",
+  "url": "http://arxiv.org/abs/2102.01854v4",
+  "venue": "arXiv",
+  "abstract": "Federated learning enables clients to collaboratively learn a shared global model without sharing their local training data with a cloud server. However, malicious clients can corrupt the global model to predict incorrect labels for testing examples. Existing defenses against malicious clients leverage Byzantine-robust federated learning methods. However, these methods cannot provably guarantee that the predicted label for a testing example is not affected by malicious clients. We bridge this gap via ensemble federated learning. In particular, given any base federated learning algorithm, we use the algorithm to learn multiple global models, each of which is learnt using a randomly selected subset of clients. When predicting the label of a testing example, we take majority vote among the global models. We show that our ensemble federated learning with any base federated learning algorithm is provably secure against malicious clients. Specifically, the label predicted by our ensemble global model for a testing example is provably not affected by a bounded number of malicious clients. Moreover, we show that our derived bound is tight. We evaluate our method on MNIST and Human Activity Recognition datasets. For instance, our method can achieve a certified accuracy of 88% on MNIST when 20 out of 1,000 clients are malicious.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Toward Malicious Clients Detection in Federated Learning",
+  "year": "2025",
+  "url": "http://arxiv.org/abs/2505.09110v2",
+  "venue": "arXiv",
+  "abstract": "Federated learning (FL) enables multiple clients to collaboratively train a global machine learning model without sharing their raw data. However, the decentralized nature of FL introduces vulnerabilities, particularly to poisoning attacks, where malicious clients manipulate their local models to disrupt the training process. While Byzantine-robust aggregation rules have been developed to mitigate such attacks, they remain inadequate against more advanced threats. In response, recent advancements have focused on FL detection techniques to identify potentially malicious participants. Unfortunately, these methods often misclassify numerous benign clients as threats or rely on unrealistic assumptions about the server's capabilities. In this paper, we propose a novel algorithm, SafeFL, specifically designed to accurately identify malicious clients in FL. The SafeFL approach involves the server collecting a series of global models to generate a synthetic dataset, which is then used to distinguish between malicious and benign models based on their behavior. Extensive testing demonstrates that SafeFL outperforms existing methods, offering superior efficiency and accuracy in detecting malicious clients.",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Using Anomaly Detection to Detect Poisoning Attacks in Federated Learning Applications",
+  "year": "2022",
+  "url": "http://arxiv.org/abs/2207.08486v4",
+  "venue": "arXiv",
+  "abstract": "Adversarial attacks such as poisoning attacks have attracted the attention of many machine learning researchers. Traditionally, poisoning attacks attempt to inject adversarial training data in order to manipulate the trained model. In federated learning (FL), data poisoning attacks can be generalized to model poisoning attacks, which cannot be detected by simpler methods due to the lack of access to local training data by the detector. State-of-the-art poisoning attack detection methods for FL have various weaknesses, e.g., the number of attackers has to be known or not high enough, working with i.i.d. data only, and high computational complexity. To overcome above weaknesses, we propose a novel framework for detecting poisoning attacks in FL, which employs a reference model based on a public dataset and an auditor model to detect malicious updates. We implemented a detector based on the proposed framework and using a one-class support vector machine (OC-SVM), which reaches the lowest possible computational complexity O(K) where K is the number of clients. We evaluated our detector's performance against state-of-the-art (SOTA) poisoning attacks for two typical applications of FL: electrocardiograph (ECG) classification and human activity recognition (HAR). Our experimental results validated the performance of our detector over other SOTA detection methods.",
+  "queries": [
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "An Empirical Analysis of Federated Learning Models Subject to Label-Flipping Adversarial Attack",
+  "year": "2024",
+  "url": "http://arxiv.org/abs/2412.18507v1",
+  "venue": "arXiv",
+  "abstract": "In this paper, we empirically analyze adversarial attacks on selected federated learning models. The specific learning models considered are Multinominal Logistic Regression (MLR), Support Vector Classifier (SVC), Multilayer Perceptron (MLP), Convolution Neural Network (CNN), %Recurrent Neural Network (RNN), Random Forest, XGBoost, and Long Short-Term Memory (LSTM). For each model, we simulate label-flipping attacks, experimenting extensively with 10 federated clients and 100 federated clients. We vary the percentage of adversarial clients from 10% to 100% and, simultaneously, the percentage of labels flipped by each adversarial client is also varied from 10% to 100%. Among other results, we find that models differ in their inherent robustness to the two vectors in our label-flipping attack, i.e., the percentage of adversarial clients, and the percentage of labels flipped by each adversarial client. We discuss the potential practical implications of our results.",
+  "queries": [
+   "Q1",
+   "Q3",
+   "Q4"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Attacking Distance-aware Attack: A Semi-targeted Poisoning Attack on Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.36227/techrxiv.20339091.v2",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Attacking Distance-aware Attack: Semi-targeted Model Poisoning on Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.36227/techrxiv.20339091.v3",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Blockchain-Secured Federated Learning with SMPC for Poisoning Attack Mitigation in Healthcare",
+  "year": "2026",
+  "url": "https://doi.org/10.21275/sr26302215304",
+  "venue": "International Journal of Science and Research (IJSR)",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Can You Really Backdoor Federated Learning?",
+  "year": "2019",
+  "url": "http://arxiv.org/abs/1911.07963v2",
+  "venue": "arXiv",
+  "abstract": "The decentralized nature of federated learning makes detecting and defending against adversarial attacks a challenging task. This paper focuses on backdoor attacks in the federated learning setting, where the goal of the adversary is to reduce the performance of the model on targeted tasks while maintaining good performance on the main task. Unlike existing works, we allow non-malicious clients to have correctly labeled samples from the targeted tasks. We conduct a comprehensive study of backdoor attacks and defenses for the EMNIST dataset, a real-life, user-partitioned, and non-iid dataset. We observe that in the absence of defenses, the performance of the attack largely depends on the fraction of adversaries present and the \"complexity'' of the targeted task. Moreover, we show that norm clipping and \"weak'' differential privacy mitigate the attacks without hurting the overall performance. We have implemented the attacks and defenses in TensorFlow Federated (TFF), a TensorFlow framework for federated learning. In open-sourcing our code, our goal is to encourage researchers to contribute new attacks and defenses and evaluate them on standard federated datasets.",
+  "queries": [
+   "Q1",
+   "Q3",
+   "Q4"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Data Poisoning Attacks on Federated Machine Learning",
+  "year": "2020",
+  "url": "http://arxiv.org/abs/2004.10020v1",
+  "venue": "arXiv",
+  "abstract": "Federated machine learning which enables resource constrained node devices (e.g., mobile phones and IoT devices) to learn a shared model while keeping the training data local, can provide privacy, security and economic benefits by designing an effective communication protocol. However, the communication protocol amongst different nodes could be exploited by attackers to launch data poisoning attacks, which has been demonstrated as a big threat to most machine learning models. In this paper, we attempt to explore the vulnerability of federated machine learning. More specifically, we focus on attacking a federated multi-task learning framework, which is a federated learning framework via adopting a general multi-task learning framework to handle statistical challenges. We formulate the problem of computing optimal poisoning attacks on federated multi-task learning as a bilevel program that is adaptive to arbitrary choice of target nodes and source attacking nodes. Then we propose a novel systems-aware optimization method, ATTack on Federated Learning (AT2FL), which is efficiency to derive the implicit gradients for poisoned data, and further compute optimal attack strategies in the federated machine learning. Our work is an earlier study that considers issues of data poisoning attack for federated learning. To the end, experimental results on real-world datasets show that federated multi-task learning model is very sensitive to poisoning attacks, when the attackers either directly poison the target nodes or indirectly poison the related nodes by exploiting the communication protocol.",
+  "queries": [
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Detecting Malicious Clients in Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/ictp67998.2026.11485034",
+  "venue": "2026 International Conference on ICT and Photonics (ICTP)",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Detection of Malicious Clients in Federated Learning Using Graph Neural Network",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/access.2025.3565712",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "FMPA: Fragment Model Poisoning Attack in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.21203/rs.3.rs-4798683/v1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "FedSecure: A Robust Federated Learning Framework for Adaptive Anomaly Detection and Poisoning Attack Mitigation in IoMT",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/satc65530.2025.11137301",
+  "venue": "2025 1st International Conference on Secure IoT, Assured and Trusted Computing (SATC)",
+  "abstract": "",
+  "queries": [
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Learning Poisoning Attack Detection: Reconfiguration Algorithm TopK-FLcredit",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/acie61839.2024.00009",
+  "venue": "2024 4th Asia Conference on Information Engineering (ACIE)",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Learning With Explainable AI for Malicious Traffic Detection in IoT Networks",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/access.2025.3613459",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q2",
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Intrusion Detection Based on Federated Learning: A Systematic Review",
+  "year": "2025",
+  "url": "https://doi.org/10.1145/3731596",
+  "venue": "ACM Computing Surveys",
+  "abstract": "",
+  "queries": [
+   "Q2",
+   "Q3",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FLDetector: Defending Federated Learning Against Model Poisoning Attacks via Detecting Malicious Clients",
+  "year": "2022",
+  "url": "http://arxiv.org/abs/2207.09209v4",
+  "venue": "arXiv",
+  "abstract": "Federated learning (FL) is vulnerable to model poisoning attacks, in which malicious clients corrupt the global model via sending manipulated model updates to the server. Existing defenses mainly rely on Byzantine-robust FL methods, which aim to learn an accurate global model even if some clients are malicious. However, they can only resist a small number of malicious clients in practice. It is still an open challenge how to defend against model poisoning attacks with a large number of malicious clients. Our FLDetector addresses this challenge via detecting malicious clients. FLDetector aims to detect and remove the majority of the malicious clients such that a Byzantine-robust FL method can learn an accurate global model using the remaining clients. Our key observation is that, in model poisoning attacks, the model updates from a client in multiple iterations are inconsistent. Therefore, FLDetector detects malicious clients via checking their model-updates consistency. Roughly speaking, the server predicts a client's model update in each iteration based on its historical model updates using the Cauchy mean value theorem and L-BFGS, and flags a client as malicious if the received model update from the client and the predicted model update are inconsistent in multiple iterations. Our extensive experiments on three benchmark datasets show that FLDetector can accurately detect malicious clients in multiple state-of-the-art model poisoning attacks. After removing the detected malicious clients, existing Byzantine-robust FL methods can learn accurate global models.Our code is available at https://github.com/zaixizhang/FLDetector.",
+  "queries": [
+   "Q1",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "FLIFRA: Hybrid Data Poisoning Attack Detection in Federated Learning for IoT Security",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/smc58881.2025.11343314",
+  "venue": "2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+  "abstract": "",
+  "queries": [
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "MPAF: Model Poisoning Attacks to Federated Learning based on Fake Clients",
+  "year": "2022",
+  "url": "http://arxiv.org/abs/2203.08669v2",
+  "venue": "arXiv",
+  "abstract": "Existing model poisoning attacks to federated learning assume that an attacker has access to a large fraction of compromised genuine clients. However, such assumption is not realistic in production federated learning systems that involve millions of clients. In this work, we propose the first Model Poisoning Attack based on Fake clients called MPAF. Specifically, we assume the attacker injects fake clients to a federated learning system and sends carefully crafted fake local model updates to the cloud server during training, such that the learnt global model has low accuracy for many indiscriminate test inputs. Towards this goal, our attack drags the global model towards an attacker-chosen base model that has low accuracy. Specifically, in each round of federated learning, the fake clients craft fake local model updates that point to the base model and scale them up to amplify their impact before sending them to the cloud server. Our experiments show that MPAF can significantly decrease the test accuracy of the global model, even if classical defenses and norm clipping are adopted, highlighting the need for more advanced defenses.",
+  "queries": [
+   "Q1",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Personalized federated learning-based intrusion detection system: Poisoning attack and defense",
+  "year": "2024",
+  "url": "https://doi.org/10.1016/j.future.2023.10.005",
+  "venue": "Future Generation Computer Systems",
+  "abstract": "",
+  "queries": [
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Poisoning Attacks on Federated Learning-based IoT Intrusion Detection System",
+  "year": "2020",
+  "url": "https://doi.org/10.14722/diss.2020.23003",
+  "venue": "Workshop on Decentralized IoT Systems and Security (DISS)",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "SAD-HSA: A Secure Framework for Detecting Malicious Client Updates in Federated Learning through Statistical Anomaly Detection and Hybrid Aggregation",
+  "year": "2026",
+  "url": "https://doi.org/10.1016/j.procs.2026.08.351",
+  "venue": "Procedia Computer Science",
+  "abstract": "",
+  "queries": [
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "A Fully Privacy-Preserving Solution for Anomaly Detection in IoT using Federated Learning and Homomorphic Encryption",
+  "year": "2023",
+  "url": "https://doi.org/10.1007/s10796-023-10443-0",
+  "venue": "Information Systems Frontiers",
+  "abstract": "",
+  "queries": [
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "A Lightweight Dual-Server Aggregation Federated Learning Framework with Malicious Client Identification",
+  "year": "2025",
+  "url": "https://doi.org/10.2139/ssrn.5369238",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "ANA: An Adaptive Non-outlier-detection-based Aggregation Algorithm Against Poisoning Attack for Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.1145/3622896.3622901",
+  "venue": "2023 4th International Conference on Control, Robotics and Intelligent System",
+  "abstract": "",
+  "queries": [
+   "Q3",
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Adaptive Trust-Aware Federated Learning for Detecting Malicious Clients in Healthcare Networks:A Survey",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/icici68773.2026.11580619",
+  "venue": "2026 4th International Conference on Inventive Computing and Informatics (ICICI)",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "BlockFedGuard: Blockchain-Enabled Federated Learning for Robust Intrusion Detection in Consumer IoT Networks under Poisoning Attacks",
+  "year": "2026",
+  "url": "https://doi.org/10.2139/ssrn.7659319",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q3",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Blockchain-based Monitoring for Poison Attack Detection in Decentralized Federated Learning",
+  "year": "2022",
+  "url": "http://arxiv.org/abs/2210.02873v1",
+  "venue": "arXiv",
+  "abstract": "Federated Learning (FL) is a machine learning technique that addresses the privacy challenges in terms of access rights of local datasets by enabling the training of a model across nodes holding their data samples locally. To achieve decentralized federated learning, blockchain-based FL was proposed as a distributed FL architecture. In decentralized FL, the chief is eliminated from the learning process as workers collaborate between each other to train the global model. Decentralized FL applications need to account for the additional delay incurred by blockchain-based FL deployments. Particularly in this setting, to detect targeted/untargeted poisoning attacks, we investigate the end-to-end learning completion latency of a realistic decentralized FL process protected against poisoning attacks. We propose a technique which consists in decoupling the monitoring phase from the detection phase in defenses against poisoning attacks in a decentralized federated learning deployment that aim at monitoring the behavior of the workers. We demonstrate that our proposed blockchain-based monitoring improved network scalability, robustness and time efficiency. The parallelization of operations results in minimized latency over the end-to-end communication, computation, and consensus delays incurred during the FL and blockchain operations.",
+  "queries": [
+   "Q3",
+   "Q4"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Byzantine-robust Federated Learning through Collaborative Malicious Gradient Filtering",
+  "year": "2022",
+  "url": "https://doi.org/10.1109/icdcs54860.2022.00120",
+  "venue": "IEEE International Conference on Distributed Computing Systems (ICDCS)",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Clustered federated learning architecture for network anomaly detection in large scale heterogeneous IoT networks",
+  "year": "2023",
+  "url": "https://doi.org/10.1016/j.cose.2023.103299",
+  "venue": "Computers & Security",
+  "abstract": "",
+  "queries": [
+   "Q3",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "CrowdGuard: Federated Backdoor Detection in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.14722/ndss.2024.23233",
+  "venue": "Network and Distributed System Security Symposium",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "DeepSight: Mitigating Backdoor Attacks in Federated Learning Through Deep Model Inspection",
+  "year": "2022",
+  "url": "https://doi.org/10.14722/ndss.2022.23156",
+  "venue": "Network and Distributed System Security Symposium",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Defending against Reconstruction Attack in Vertical Federated Learning",
+  "year": "2021",
+  "url": "http://arxiv.org/abs/2107.09898v1",
+  "venue": "arXiv",
+  "abstract": "Recently researchers have studied input leakage problems in Federated Learning (FL) where a malicious party can reconstruct sensitive training inputs provided by users from shared gradient. It raises concerns about FL since input leakage contradicts the privacy-preserving intention of using FL. Despite a relatively rich literature on attacks and defenses of input reconstruction in Horizontal FL, input leakage and protection in vertical FL starts to draw researcher's attention recently. In this paper, we study how to defend against input leakage attacks in Vertical FL. We design an adversarial training-based framework that contains three modules: adversarial reconstruction, noise regularization, and distance correlation minimization. Those modules can not only be employed individually but also applied together since they are independent to each other. Through extensive experiments on a large-scale industrial online advertising dataset, we show our framework is effective in protecting input privacy while retaining the model utility.",
+  "queries": [
+   "Q3",
+   "Q4"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Detecting Malicious Clients Based on Autoencoders in Federated Learning for Indoor Localization",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/access.2026.3676398",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Detection and Prevention Against Poisoning Attacks in Federated Learning",
+  "year": "2022",
+  "url": "http://arxiv.org/abs/2210.14944v1",
+  "venue": "arXiv",
+  "abstract": "This paper proposes and investigates a new approach for detecting and preventing several different types of poisoning attacks from affecting a centralized Federated Learning model via average accuracy deviation detection (AADD). By comparing each client's accuracy to all clients' average accuracy, AADD detect clients with an accuracy deviation. The implementation is further able to blacklist clients that are considered poisoned, securing the global model from being affected by the poisoned nodes. The proposed implementation shows promising results in detecting poisoned clients and preventing the global model's accuracy from deteriorating.",
+  "queries": [
+   "Q3",
+   "Q4"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "D\u00cfoT: A Federated Self-learning Anomaly Detection System for IoT",
+  "year": "2019",
+  "url": "https://doi.org/10.1109/icdcs.2019.00080",
+  "venue": "IEEE International Conference on Distributed Computing Systems (ICDCS)",
+  "abstract": "",
+  "queries": [
+   "Q3",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FOFed: Fuzzy Optimization for Detecting Malicious Clients in Federated Learning",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/ccai65422.2025.11189653",
+  "venue": "2025 IEEE 5th International Conference on Computer Communication and Artificial Intelligence (CCAI)",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "False-Positive-Resilient Trajectory-Based Defense Against Label-Flip Poisoning in Federated Learning-Based Intrusion Detection Systems for Heterogeneous IoT Networks",
+  "year": "2026",
+  "url": "https://doi.org/10.2139/ssrn.7088373",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Learning Under Attack: Exposing Vulnerabilities through Data Poisoning Attacks in Computer Networks",
+  "year": "2024",
+  "url": "https://doi.org/10.36227/techrxiv.170492270.09799501/v1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Learning with Provable Security Against Malicious Clients in IoT Networks",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/vcc60689.2023.10474836",
+  "venue": "2023 IEEE Virtual Conference on Communications (VCC)",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "How To Backdoor Federated Learning",
+  "year": "2018",
+  "url": "https://doi.org/10.48550/arxiv.1807.00459",
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "How the Target Matters: Semi-Targeted Model Poisoning Attack on Federated Learning",
+  "year": "2022",
+  "url": "https://doi.org/10.36227/techrxiv.20339091.v1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Long-Short History of Gradients Is All You Need: Detecting Malicious and Unreliable Clients in Federated Learning",
+  "year": "2022",
+  "url": "https://doi.org/10.1007/978-3-031-17143-7_22",
+  "venue": "Lecture notes in computer science",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Model Poisoning Attacks to Federated Learning based on Fake Clients",
+  "year": "2025",
+  "url": "https://doi.org/10.21203/rs.3.rs-7109247/v1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Poisoning Attacks in Federated Learning: A Survey",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/access.2023.3238823",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Poisoning Attacks in Federated Learning: An Accountability- Oriented Survey with Centralized Learning as a Baseline",
+  "year": "2026",
+  "url": "https://doi.org/10.3390/jcp6040133",
+  "venue": "Journal of Cybersecurity and Privacy",
+  "abstract": "",
+  "queries": [
+   "Q3",
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "RAB$^2$-DEF: Dynamic and explainable defense against adversarial attacks in Federated Learning to fair poor clients",
+  "year": "2024",
+  "url": "http://arxiv.org/abs/2410.08244v2",
+  "venue": "arXiv",
+  "abstract": "At the same time that artificial intelligence is becoming popular, concern and the need for regulation is growing, including among other requirements the data privacy. In this context, Federated Learning is proposed as a solution to data privacy concerns derived from different source data scenarios due to its distributed learning. The defense mechanisms proposed in literature are just focused on defending against adversarial attacks and the performance, leaving aside other important qualities such as explainability, fairness to poor quality clients, dynamism in terms of attacks configuration and generality in terms of being resilient against different kinds of attacks. In this work, we propose RAB$^2$-DEF, a $\\textbf{r}$esilient $\\textbf{a}$gainst $\\textbf{b}\\text{yzantine}$ and $\\textbf{b}$ackdoor attacks which is $\\textbf{d}$ynamic, $\\textbf{e}$xplainable and $\\textbf{f}$air to poor clients using local linear explanations. We test the performance of RAB$^2$-DEF in image datasets and both byzantine and backdoor attacks considering the state-of-the-art defenses and achieve that RAB$^2$-DEF is a proper defense at the same time that it boosts the other qualities towards trustworthy artificial intelligence.",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Similarity-based Filtering for Defending Against Malicious Clients in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/bigdata62323.2024.10825131",
+  "venue": "2024 IEEE International Conference on Big Data (BigData)",
+  "abstract": "",
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "The Evolution of Federated Learning-Based Intrusion Detection and Mitigation: A Survey",
+  "year": "2022",
+  "url": "https://doi.org/10.1109/tnsm.2022.3177512",
+  "venue": "IEEE Transactions on Network and Service Management",
+  "abstract": "",
+  "queries": [
+   "Q3",
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Untargeted Poisoning Attack Detection in Federated Learning via Behavior AttestationAl",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/access.2023.3330144",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q4",
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Wavelet Scattering Transform and Fourier Representation for Offline Detection of Malicious Clients in Federated Learning",
+  "year": "2025",
+  "url": "http://arxiv.org/abs/2506.09674v2",
+  "venue": "arXiv",
+  "abstract": "Federated Learning (FL) enables the training of machine learning models across decentralized clients while preserving data privacy. However, the presence of anomalous or corrupted clients - such as those with faulty sensors or non representative data distributions - can significantly degrade model performance. Detecting such clients without accessing raw data remains a key challenge. We propose WAFFLE (Wavelet and Fourier representations for Federated Learning) a detection algorithm that labels malicious clients {\\it before training}, using locally computed compressed representations derived from either the Wavelet Scattering Transform (WST) or the Fourier Transform. Both approaches provide low-dimensional, task-agnostic embeddings suitable for unsupervised client separation. A lightweight detector, trained on a distillated public dataset, performs the labeling with minimal communication and computational overhead. While both transforms enable effective detection, WST offers theoretical advantages, such as non-invertibility and stability to local deformations, that make it particularly well-suited to federated scenarios. Experiments on benchmark datasets show that our method improves detection accuracy and downstream classification performance compared to existing FL anomaly detection algorithms, validating its effectiveness as a pre-training alternative to online detection strategies.",
+  "queries": [
+   "Q2",
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "A Client-level Assessment of Collaborative Backdoor Poisoning in Non-IID Federated Learning",
+  "year": "2025",
+  "url": "http://arxiv.org/abs/2504.12875v2",
+  "venue": "arXiv",
+  "abstract": "Federated learning (FL) enables collaborative model training using decentralized private data from multiple clients. While FL has shown robustness against poisoning attacks with basic defenses, our research reveals new vulnerabilities stemming from non-independent and identically distributed (non-IID) data among clients. These vulnerabilities pose a substantial risk of model poisoning in real-world FL scenarios. To demonstrate such vulnerabilities, we develop a novel collaborative backdoor poisoning attack called CollaPois. In this attack, we distribute a single pre-trained model infected with a Trojan to a group of compromised clients. These clients then work together to produce malicious gradients, causing the FL model to consistently converge towards a low-loss region centered around the Trojan-infected model. Consequently, the impact of the Trojan is amplified, especially when the benign clients have diverse local data distributions and scattered local gradients. CollaPois stands out by achieving its goals while involving only a limited number of compromised clients, setting it apart from existing attacks. Also, CollaPois effectively avoids noticeable shifts or degradation in the FL model's performance on legitimate data samples, allowing it to operate stealthily and evade detection by advanced robust FL algorithms. Thorough theoretical analysis and experiments conducted on various benchmark datasets demonstrate the superiority of CollaPois compared to state-of-the-art backdoor attacks. Notably, CollaPois bypasses existing backdoor defenses, especially in scenarios where clients possess diverse data distributions. Moreover, the results show that CollaPois remains effective even when involving a small number of compromised clients. Notably, clients whose local data is closely aligned with compromised clients experience higher risks of backdoor infections.",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Adaptive Byzantine-Resilient Federated Learning Framework for Smart Home IoT Anomaly Detection",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/icosics70095.2026.11746638",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Anomaly Detection in Federated Learning: A Comprehensive Study on Data Poisoning and Energy Consumption Patterns in IoT Devices",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/ciot63799.2024.10757173",
+  "venue": "Conference on Cloud and Internet of Things (CIoT)",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FLCert: Provably Secure Federated Learning against Poisoning Attacks",
+  "year": "2022",
+  "url": "http://arxiv.org/abs/2210.00584v2",
+  "venue": "arXiv",
+  "abstract": "Due to its distributed nature, federated learning is vulnerable to poisoning attacks, in which malicious clients poison the training process via manipulating their local training data and/or local model updates sent to the cloud server, such that the poisoned global model misclassifies many indiscriminate test inputs or attacker-chosen ones. Existing defenses mainly leverage Byzantine-robust federated learning methods or detect malicious clients. However, these defenses do not have provable security guarantees against poisoning attacks and may be vulnerable to more advanced attacks. In this work, we aim to bridge the gap by proposing FLCert, an ensemble federated learning framework, that is provably secure against poisoning attacks with a bounded number of malicious clients. Our key idea is to divide the clients into groups, learn a global model for each group of clients using any existing federated learning method, and take a majority vote among the global models to classify a test input. Specifically, we consider two methods to group the clients and propose two variants of FLCert correspondingly, i.e., FLCert-P that randomly samples clients in each group, and FLCert-D that divides clients to disjoint groups deterministically. Our extensive experiments on multiple datasets show that the label predicted by our FLCert for a test input is provably unaffected by a bounded number of malicious clients, no matter what poisoning attacks they use.",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "FedGDD: Defending Federated Learning Against Targeted Model Poisoning Sybil Attacks Based on Gradient Drift Detection",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/tr.2026.3696364",
+  "venue": "IEEE Transactions on Reliability",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedKD-IDS: A robust intrusion detection system using knowledge distillation-based semi-supervised federated learning and anti-poisoning attack mechanism",
+  "year": "2024",
+  "url": "https://doi.org/10.1016/j.inffus.2024.102807",
+  "venue": "Information Fusion",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Hybrid Deep Learning Framework for IoT Intrusion Detection Using N-BaIoT, CICIoT2023, and BoT-IoT Datasets",
+  "year": "2026",
+  "url": "https://doi.org/10.21203/rs.3.rs-10580856/v1",
+  "venue": "Research Square",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Honest Score Client Selection Scheme: Preventing Federated Learning Label Flipping Attacks in Non-IID Scenarios",
+  "year": "2023",
+  "url": "http://arxiv.org/abs/2311.05826v1",
+  "venue": "arXiv",
+  "abstract": "Federated Learning (FL) is a promising technology that enables multiple actors to build a joint model without sharing their raw data. The distributed nature makes FL vulnerable to various poisoning attacks, including model poisoning attacks and data poisoning attacks. Today, many byzantine-resilient FL methods have been introduced to mitigate the model poisoning attack, while the effectiveness when defending against data poisoning attacks still remains unclear. In this paper, we focus on the most representative data poisoning attack - \"label flipping attack\" and monitor its effectiveness when attacking the existing FL methods. The results show that the existing FL methods perform similarly in Independent and identically distributed (IID) settings but fail to maintain the model robustness in Non-IID settings. To mitigate the weaknesses of existing FL methods in Non-IID scenarios, we introduce the Honest Score Client Selection (HSCS) scheme and the corresponding HSCSFL framework. In the HSCSFL, The server collects a clean dataset for evaluation. Under each iteration, the server collects the gradients from clients and then perform HSCS to select aggregation candidates. The server first evaluates the performance of each class of the global model and generates the corresponding risk vector to indicate which class could be potentially attacked. Similarly, the server evaluates the client's model and records the performance of each class as the accuracy vector. The dot product of each client's accuracy vector and global risk vector is generated as the client's host score; only the top p\\% host score clients are included in the following aggregation. Finally, server aggregates the gradients and uses the outcome to update the global model. The comprehensive experimental results show our HSCSFL effectively enhances the FL robustness and defends against the \"label flipping attack.\"",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ]
+ },
+ {
+  "title": "TRDL: Temporal reference deviation learning for malicious client detection and Byzantine-resilient federated aggregation under non-IID environments",
+  "year": "2026",
+  "url": "https://doi.org/10.1016/j.ins.2026.124501",
+  "venue": "Information Sciences",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "A Byzantine-Resilient Federated Learning Framework with Cryptographic Gradient Attestation Against Coordinated Model Poisoning Attacks",
+  "year": "2026",
+  "url": "https://doi.org/10.3390/electronics15173842",
+  "venue": "Electronics",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "A Federated Graph-Based Intrusion Detection Framework for Unknown Attack Detection in Internet of Medical Things(IoMT)",
+  "year": "2026",
+  "url": "https://doi.org/10.21203/rs.3.rs-10527748/v1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "A Federated Learning Data Poisoning Attacker Detection Method based on Credibility and Data Quality",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/cyberc66434.2025.00012",
+  "venue": "2025 International Conference on Cyber-Enabled Distributed Computing and Knowledge Discovery (CyberC)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "A Federated Weighted Learning Algorithm Against Poisoning Attacks",
+  "year": "2025",
+  "url": "https://doi.org/10.1007/s44196-025-00819-2",
+  "venue": "International Journal of Computational Intelligence Systems",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "A Max-Min Security Game for Coordinated Backdoor Attacks on Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/bigdata59044.2023.10386756",
+  "venue": "2023 IEEE International Conference on Big Data (BigData)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "A Robust Federated Learning Against Data Poisoning Attacks: Prevention and Detection of Attacked Nodes",
+  "year": "2025",
+  "url": "https://doi.org/10.20944/preprints202506.2218.v2",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "A Robust Federated Learning System Against Data Poisoning Attacks in IoT Networks",
+  "year": "2025",
+  "url": "https://doi.org/10.1007/s40860-025-00263-1",
+  "venue": "Journal of Reliable Intelligent Environments",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "A Study on the Efficiency of Combined Reconstruction and Poisoning Attacks in Federated Learning",
+  "year": "2025",
+  "url": "https://doi.org/10.47852/bonviewjdsis52023970",
+  "venue": "Journal of Data Science and Intelligent Systems",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "A Survey on Securing Federated Learning: Analysis of Applications, Attacks, Challenges, and Trends",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/access.2023.3269980",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "A THEORETICAL FRAMEWORK FOR PRIVACY-PRESERVING FEDERATED LEARNING INTEGRATING DIFFERENTIAL PRIVACY, SECURE AGGREGATION, AND MALICIOUS-CLIENT DETECTION",
+  "year": "2026",
+  "url": "https://doi.org/10.5281/zenodo.24778808",
+  "venue": "Perspectives in Social Sciences",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "A federated learning-based zero trust intrusion detection system for Internet of Things",
+  "year": "2024",
+  "url": "https://doi.org/10.1016/j.adhoc.2024.103540",
+  "venue": "Ad Hoc Networks",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "A new federated learning system with attention-aware aggregation method for intrusion detection systems",
+  "year": "2025",
+  "url": "https://doi.org/10.1016/b978-0-44-329032-9.00014-2",
+  "venue": "Advanced Machine Learning for Cyber-Attack Detection in IoT Networks",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "A review of Federated Learning in Intrusion Detection Systems for IoT",
+  "year": "2022",
+  "url": "http://arxiv.org/abs/2204.12443v2",
+  "venue": "arXiv",
+  "abstract": "Intrusion detection systems are evolving into intelligent systems that perform data analysis searching for anomalies in their environment. The development of deep learning technologies opened the door to build more complex and effective threat detection models. However, training those models may be computationally infeasible in most Internet of Things devices. Current approaches rely on powerful centralized servers that receive data from all their parties -- violating basic privacy constraints and substantially affecting response times and operational costs due to the huge communication overheads. To mitigate these issues, Federated Learning emerged as a promising approach where different agents collaboratively train a shared model, neither exposing training data to others nor requiring a compute-intensive centralized infrastructure. This paper focuses on the application of Federated Learning approaches in the field of Intrusion Detection. Both technologies are described in detail and current scientific progress is reviewed and categorized. Finally, the paper highlights the limitations present in recent works and presents some future directions for this technology.",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "ABC-FL: Anomalous and Benign client Classification in Federated Learning",
+  "year": "2021",
+  "url": "http://arxiv.org/abs/2108.04551v4",
+  "venue": "arXiv",
+  "abstract": "Federated Learning is a distributed machine learning framework designed for data privacy preservation i.e., local data remain private throughout the entire training and testing procedure. Federated Learning is gaining popularity because it allows one to use machine learning techniques while preserving privacy. However, it inherits the vulnerabilities and susceptibilities raised in deep learning techniques. For instance, Federated Learning is particularly vulnerable to data poisoning attacks that may deteriorate its performance and integrity due to its distributed nature and inaccessibility to the raw data. In addition, it is extremely difficult to correctly identify malicious clients due to the non-Independently and/or Identically Distributed (non-IID) data. The real-world data can be complex and diverse, making them hardly distinguishable from the malicious data without direct access to the raw data. Prior research has focused on detecting malicious clients while treating only the clients having IID data as benign. In this study, we propose a method that detects and classifies anomalous clients from benign clients when benign ones have non-IID data. Our proposed method leverages feature dimension reduction, dynamic clustering, and cosine similarity-based clipping. The experimental results validates that our proposed method not only classifies the malicious clients but also alleviates their negative influences from the entire procedure. Our findings may be used in future studies to effectively eliminate anomalous clients when building a model with diverse data.",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "ARMOR: Adaptive Resilience Against Model Poisoning Attacks in Continual Federated Learning for Mobile Indoor Localization",
+  "year": "2025",
+  "url": "https://doi.org/10.2139/ssrn.5990136",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Adaptive Client Selection for Federated IoT Intrusion Detection Under Non-IID Data Distributions",
+  "year": "2026",
+  "url": "https://doi.org/10.3390/s26227323",
+  "venue": "Sensors",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Adaptive Federated Learning Defense Against Byzantine Attacks and Concept Drift in IIoT",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/iscas66217.2026.11562686",
+  "venue": "2026 IEEE International Symposium on Circuits and Systems (ISCAS)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Adaptive Hierarchical Federated Learning for IoT Anomaly Detection",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/access.2025.3628986",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Adaptive graph attention-based federated learning for IoT intrusion detection: mitigating poisoning attacks",
+  "year": "2025",
+  "url": "https://doi.org/10.7717/peerj-cs.3281",
+  "venue": "PeerJ Computer Science",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Adaptive model poisoning detection in federated learning for EV charging networks: a blockchain-anchored explainable AI approach",
+  "year": "2026",
+  "url": "https://doi.org/10.1186/s43067-026-00401-6",
+  "venue": "Journal of Electrical Systems and Information Technology",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Adaptive trust evaluation and representation-based robust aggregation against poisoning attacks in federated learning",
+  "year": "2026",
+  "url": "https://doi.org/10.1038/s41598-026-50985-2",
+  "venue": "Scientific Reports",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Advancing Hybrid Defense for Byzantine Attacks in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.48550/arxiv.2409.06474",
+  "venue": "arXiv",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "AgentGuard-FL: A robust agentic federated intrusion detection system against confidence-aware label-flipping attacks",
+  "year": "2026",
+  "url": "https://doi.org/10.1016/j.eswa.2026.135328",
+  "venue": "Expert Systems with Applications",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "AgrAmplifier: Defending Federated Learning Against Poisoning Attacks Through Local Update Amplification",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/tifs.2023.3333555",
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "An Ensemble Multi-View Federated Learning Intrusion Detection for IoT",
+  "year": "2021",
+  "url": "https://doi.org/10.1109/access.2021.3107337",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Anomalous Client Detection in Federated Learning",
+  "year": "2024",
+  "url": "http://arxiv.org/abs/2411.01490v1",
+  "venue": "arXiv",
+  "abstract": "Federated learning (FL), with the growing IoT and edge computing, is seen as a promising solution for applications that are latency- and privacy-aware. However, due to the widespread dispersion of data across many clients, it is challenging to monitor client anomalies caused by malfunctioning devices or unexpected events. The majority of FL solutions now in use concentrate on the classification problem, ignoring situations in which anomaly detection may also necessitate privacy preservation and effectiveness. The system in federated learning is unable to manage the potentially flawed behavior of its clients completely. These behaviors include sharing arbitrary parameter values and causing a delay in convergence since clients are chosen at random without knowing the malfunctioning behavior of the client. Client selection is crucial in terms of the efficiency of the federated learning framework. The challenges such as client drift and handling slow clients with low computational capability are well-studied in FL. However, the detection of anomalous clients either for security or for overall performance in the FL frameworks is hardly studied in the literature. In this paper, we propose an anomaly client detection algorithm to overcome malicious client attacks and client drift in FL frameworks. Instead of random client selection, our proposed method utilizes anomaly client detection to remove clients from the FL framework, thereby enhancing the security and efficiency of the overall system. This proposed method improves the global model convergence in almost 50\\% fewer communication rounds compared with widely used random client selection using the MNIST dataset.",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Anomaly Detection via Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/itnac59571.2023.10368517",
+  "venue": "International Telecommunication Networks and Applications Conference (ITNAC)",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Anomaly detection and defense techniques in federated learning: a comprehensive review",
+  "year": "2024",
+  "url": "https://doi.org/10.1007/s10462-024-10796-1",
+  "venue": "Artificial Intelligence Review",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Attack-aware Federated Learning via Prototype-guided Cross-cluster Knowledge Transfer for Label-space Heterogeneous Intrusion Detection",
+  "year": "2026",
+  "url": "https://doi.org/10.21203/rs.3.rs-11173311/v1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Autoencoder for Detecting Malicious Updates in Differentially Private Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.5220/0012766700003767",
+  "venue": "Proceedings of the 21st International Conference on Security and Cryptography",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Automatic Adversarial Adaption for Stealthy Poisoning Attacks in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.14722/ndss.2024.241366",
+  "venue": "Network and Distributed System Security Symposium",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "BFLIDS: Blockchain-Driven Federated Learning for Intrusion Detection in IoMT Networks",
+  "year": "2024",
+  "url": "https://doi.org/10.3390/s24144591",
+  "venue": "Sensors",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "BaFFLe: Backdoor Detection via Feedback-based Federated Learning",
+  "year": "2021",
+  "url": "https://doi.org/10.1109/icdcs51616.2021.00086",
+  "venue": "IEEE International Conference on Distributed Computing Systems (ICDCS)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Backdoor Federated Learning by Poisoning Backdoor-Critical Layers",
+  "year": "2024",
+  "url": "https://doi.org/10.48550/arxiv.2308.04466",
+  "venue": "International Conference on Learning Representations",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Backdoor attacks and defenses in federated learning: Survey, challenges and future research directions",
+  "year": "2023",
+  "url": "https://doi.org/10.1016/j.engappai.2023.107166",
+  "venue": "Engineering Applications of Artificial Intelligence",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "BackdoorIndicator: Leveraging OOD Data for Proactive Backdoor Detection in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.48550/arxiv.2405.20862",
+  "venue": "USENIX Security Symposium",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "BayBFed: Bayesian Backdoor Defense for Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/sp46215.2023.10179362",
+  "venue": "IEEE Symposium on Security and Privacy (S&P)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Blockchain Consensus Mechanisms and Enhancement Techniques for Federated Learning-Based Intrusion Detection Systems in IoT Smart Homes",
+  "year": "2026",
+  "url": "https://doi.org/10.62762/jrsc.2025.761390",
+  "venue": "Journal of Reliable and Secure Computing",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Blockchain-Enabled Defense Mechanism for Protecting Federated Learning Systems Against Malicious Node Updates",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/intcec61833.2024.10602881",
+  "venue": "2024 4th Interdisciplinary Conference on Electrics and Computer (INTCEC)",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Breakwater: Securing Federated Learning from Malicious Model Poisoning via Self-Debiasing",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/icc51166.2024.10623019",
+  "venue": "ICC 2024 - IEEE International Conference on Communications",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Byzantine robust federated learning for heterogeneous brain MRI using multisignal gradient fingerprinting and adaptive trust aggregation",
+  "year": "2026",
+  "url": "https://doi.org/10.1038/s41598-026-55855-5",
+  "venue": "Scientific Reports",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "CRFL: Certifiably Robust Federated Learning against Backdoor Attacks",
+  "year": "2021",
+  "url": "https://doi.org/10.48550/arxiv.2106.08283",
+  "venue": "International Conference on Machine Learning",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Can Differential Privacy Hinder Poisoning Attack Detection in Federated Learning?",
+  "year": "2025",
+  "url": "https://doi.org/10.3390/jsan14040083",
+  "venue": "Journal of Sensor and Actuator Networks",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "ChainShield: Blockchain-Assisted Defense against Model Poisoning and Byzantine Attacks in Federated IoT Intrusion Detection Systems",
+  "year": "2026",
+  "url": "https://doi.org/10.2139/ssrn.7659398",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Chained Anomaly Detection Models for Federated Learning: An Intrusion Detection Case Study",
+  "year": "2018",
+  "url": "https://doi.org/10.3390/app8122663",
+  "venue": "Applied Sciences",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Client Selection for Federated Learning Against Poisoning Attacks on Non-IID Data",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/wcsp62071.2024.10826713",
+  "venue": "2024 16th International Conference on Wireless Communications and Signal Processing (WCSP)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Client-Side Patching Against Backdoor Attacks in Federated Learning",
+  "year": "2025",
+  "url": "https://doi.org/10.2139/ssrn.5131392",
+  "venue": "SSRN Electronic Journal",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Cluster-Aware Trust Calibration Against Poisoning in Extreme Non-IID Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/ubmk71847.2026.11745280",
+  "venue": "2026 11th International Conference on Computer Science and Engineering (UBMK)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Comparative Review of the Intrusion Detection Systems Based on Federated Learning: Advantages and Open Challenges",
+  "year": "2022",
+  "url": "https://doi.org/10.3390/a15070247",
+  "venue": "Algorithms",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Coordinated Attacks Detection Simulation With Deep Neural Network Algorithm and Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/wccct60665.2024.10541722",
+  "venue": "2024 7th World Conference on Computing and Communication Technologies (WCCCT)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Coordinated Attacks through Graph Autoencoder in Federated Learning",
+  "year": "2025",
+  "url": "https://doi.org/10.65286/icic.v21i4.70904",
+  "venue": "Poster Volume \u2163  The 2025 Twenty-First International  Conference on Intelligent Computing July 26-29, 2025  Ningbo, China",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "DABS: Data-Agnostic Backdoor attack at the Server in Federated Learning",
+  "year": "2023",
+  "url": "http://arxiv.org/abs/2305.01267v1",
+  "venue": "arXiv",
+  "abstract": "Federated learning (FL) attempts to train a global model by aggregating local models from distributed devices under the coordination of a central server. However, the existence of a large number of heterogeneous devices makes FL vulnerable to various attacks, especially the stealthy backdoor attack. Backdoor attack aims to trick a neural network to misclassify data to a target label by injecting specific triggers while keeping correct predictions on original training data. Existing works focus on client-side attacks which try to poison the global model by modifying the local datasets. In this work, we propose a new attack model for FL, namely Data-Agnostic Backdoor attack at the Server (DABS), where the server directly modifies the global model to backdoor an FL system. Extensive simulation results show that this attack scheme achieves a higher attack success rate compared with baseline methods while maintaining normal accuracy on the clean data.",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "DEFEND: Intelligent Temporal Backdoor Detection and Mitigation in Federated Learning via Reinforcement Learning-Coordinated Multi-Layer Defense",
+  "year": "2025",
+  "url": "https://doi.org/10.21203/rs.3.rs-7907693/v1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "DaBA: Data-free Backdoor Attack against Federated Learning via Malicious Server",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/icicml60161.2023.10424802",
+  "venue": "2023 International Conference on Image Processing, Computer Vision and Machine Learning (ICICML)",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Data Poisoning Attacks Against Federated Learning Systems",
+  "year": "2020",
+  "url": "https://doi.org/10.1007/978-3-030-58951-6_24",
+  "venue": "Lecture notes in computer science",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "DeFedDist: A robust decentralized approach for federated knowledge distillation to thwart poisoning attacks against collaborative intrusion detection systems",
+  "year": "2026",
+  "url": "https://doi.org/10.1016/j.jpdc.2026.105390",
+  "venue": "Journal of Parallel and Distributed Computing",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Decision letter for \"Secure federated learning for detection and classification of attacks in multi-controller SDN network slices\"",
+  "year": "2026",
+  "url": "https://doi.org/10.1088/2631-8695/ae654e/v1/decision1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Deep Model Poisoning Attack on Federated Learning",
+  "year": "2021",
+  "url": "https://doi.org/10.3390/fi13030073",
+  "venue": "Future Internet",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Defending Against Backdoor Attacks in Federated Learning: A Triple-Phase Client-Side Approach",
+  "year": "2026",
+  "url": "https://doi.org/10.3390/electronics15020273",
+  "venue": "Electronics",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Defending Against Poisoning Attacks in Federated Learning With Blockchain",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/tai.2024.3376651",
+  "venue": "IEEE Transactions on Artificial Intelligence",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Defending Federated Learning Against Model Poisoning Attacks",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/bigdata59044.2023.10386784",
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Defending federated learning systems against untargeted sybil attacks in non-IID environments",
+  "year": "2025",
+  "url": "https://doi.org/10.1016/j.procs.2025.07.186",
+  "venue": "Procedia Computer Science",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Defense Mechanism to Thwart Model Poisoning on Non-IID Data based Federated Learning for Credit Fraud Detection System",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/esci63694.2025.10987976",
+  "venue": "2025 International Conference on Emerging Smart Computing and Informatics (ESCI)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Defense Strategies Toward Model Poisoning Attacks in Federated Learning: A Survey",
+  "year": "2022",
+  "url": "https://doi.org/10.1109/wcnc51071.2022.9771619",
+  "venue": "IEEE Wireless Communications and Networking Conference",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Defense Strategies in Federated Learning Against Adversarial Attacks",
+  "year": "2026",
+  "url": "https://doi.org/10.1007/978-3-031-99447-0_17",
+  "venue": "Adversarial Example Detection and Mitigation Using Machine Learning",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Detecting Malicious Model Updates from Federated Learning on Conditional Variational Autoencoder",
+  "year": "2021",
+  "url": "https://doi.org/10.1109/ipdps49936.2021.00075",
+  "venue": "2021 IEEE International Parallel and Distributed Processing Symposium (IPDPS)",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Detection of Poisoning Attacks in Federated Learning with Non-IID data",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/cits65975.2025.11099252",
+  "venue": "2025 International Conference on Computer, Information and Telecommunication Systems (CITS)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Diagnosing Generalization Failure in Federated IoT Intrusion Detection: Benign-Data Scarcity, Feature Ambiguity and Deployment Calibration",
+  "year": "2026",
+  "url": "https://doi.org/10.21203/rs.3.rs-12000479/v1",
+  "venue": "Research Square",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Distributed Anomaly Detection Using Federated Learning",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/access.2025.3600450",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Distributed detection of DDoS attack on 5G network slices using federated learning",
+  "year": "2025",
+  "url": "https://doi.org/10.82465/150",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Dual Perspectives on GAN-Based Data Poisoning in Federated Learning: VagueGAN Attacks and Data Poisoning Detection",
+  "year": "2026",
+  "url": "https://doi.org/10.1007/978-3-031-99447-0_18",
+  "venue": "Adversarial Example Detection and Mitigation Using Machine Learning",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "EAD-FL: Ensemble Anomaly Detection to Mitigate Poisoning Attacks in Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/csr69374.2026.11759960",
+  "venue": "IEEE International Conference on Cyber Security and Resilience (CSR)",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Enhancing Intrusion Detection Through Federated Learning With Enhanced Ghost_BiNet and Homomorphic Encryption",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/access.2024.3362347",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Enhancing federated learning for IoT-based anomaly detection: A reputation-based client selection approach",
+  "year": "2025",
+  "url": "https://doi.org/10.1016/j.aej.2025.09.019",
+  "venue": "Alexandria Engineering Journal",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Ensemble Federated Learning for Attack Detection in FSO Satellite Networks",
+  "year": "2026",
+  "url": "https://doi.org/10.5281/zenodo.21009300",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Evaluating Federated Learning for intrusion detection in Internet of Things: Review and challenges",
+  "year": "2021",
+  "url": "https://doi.org/10.1016/j.comnet.2021.108661",
+  "venue": "Computer Networks",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Evaluating Gradient Inversion Attacks and Defenses in Federated Learning",
+  "year": "2021",
+  "url": "https://doi.org/10.48550/arxiv.2112.00059",
+  "venue": "neural information processing systems",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Explainable AI-Based Defense Against Poisoning Attacks in Federated Learning for Power Quality Disturbance Classification",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/access.2026.3738276",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Explainable Federated Learning Framework for IoT Malware and Network-Based Attack Detection",
+  "year": "2026",
+  "url": "https://doi.org/10.5281/zenodo.23770411",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FD-IDS: Federated Learning with Knowledge Distillation for Intrusion Detection in Non-IID IoT Environments",
+  "year": "2025",
+  "url": "https://doi.org/10.3390/s25144309",
+  "venue": "Sensors",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FL-PLAS: Federated Learning with Partial Layer Aggregation for Backdoor Defense Against High-Ratio Malicious Clients",
+  "year": "2025",
+  "url": "https://doi.org/10.48550/arxiv.2505.12019",
+  "venue": "arXiv",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FLAD: Adaptive Federated Learning for DDoS attack detection",
+  "year": "2023",
+  "url": "https://doi.org/10.1016/j.cose.2023.103597",
+  "venue": "Computers & Security",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FLARE: A Wireless Side-Channel Fingerprinting Attack on Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/infocom59046.2026.11571658",
+  "venue": "IEEE INFOCOM 2026 - IEEE Conference on Computer Communications",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "FLDID: Federated Learning Enabled Deep Intrusion Detection in Smart Manufacturing Industries",
+  "year": "2022",
+  "url": "https://doi.org/10.3390/s22228974",
+  "venue": "Sensors",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FLRAM: Robust Aggregation Technique for Defense against Byzantine Poisoning Attacks in Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.3390/electronics12214463",
+  "venue": "Electronics",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FLShield: A Validation Based Federated Learning Framework to Defend Against Poisoning Attacks",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/sp54263.2024.00141",
+  "venue": "IEEE Symposium on Security and Privacy (S&P)",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FLTracer: Accurate Poisoning Attack Provenance in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/tifs.2024.3410014",
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FLVaccin: Unbalanced Hierarchical Federated Learning with Vaccination-Calibrated Adaptive Quarantine for Robust Poisoning Defense",
+  "year": "2026",
+  "url": "https://doi.org/10.20944/preprints202607.2135.v1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Fair detection of poisoning attacks in federated learning on non-i.i.d. data",
+  "year": "2023",
+  "url": "https://doi.org/10.1007/s10618-022-00912-6",
+  "venue": "Data Mining and Knowledge Discovery",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Fake or Compromised? Making Sense of Malicious Clients in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.1007/978-3-031-70879-4_10",
+  "venue": "Lecture notes in computer science",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Fed-urlBERT: Client-Split Federated BERT for Malicious URL Detection",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/access.2025.3629370",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedAMM: Federated Learning Against Majority Malicious Clients Using Robust Aggregation",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/tifs.2025.3607273",
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedAvg Under Attack: Poisoning and Evasion in Federated Intrusion Detection",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/wincom71292.2026.11818204",
+  "venue": "2026 13th International Conference on Wireless Networks and Mobile Communications (WINCOM)",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "FedCC: Robust Federated Learning Against Model Poisoning Attacks",
+  "year": "2026",
+  "url": "https://doi.org/10.1007/978-3-032-23450-6_9",
+  "venue": "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedDefender: Backdoor Attack Defense in Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.1145/3617574.3617858",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedDefender: Client-Side Attack-Tolerant Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.1145/3580305.3599346",
+  "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedFingerprinting: A Federated Learning Approach to Website Fingerprinting Attacks in Tor Networks",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/access.2023.3299174",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedGuard: A Diverse-Byzantine-Robust Mechanism for Federated Learning with Major Malicious Clients",
+  "year": "2025",
+  "url": "https://doi.org/10.48550/arxiv.2508.00636",
+  "venue": "arXiv",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedLS: An Anti-poisoning Attack Mechanism for Federated Network Intrusion Detection Systems Using Autoencoder-Based Latent Space Representations",
+  "year": "2023",
+  "url": "https://doi.org/10.1007/978-981-99-7032-2_2",
+  "venue": "Lecture notes in computer science",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedMUP: Federated Learning driven Malicious User Prediction Model for Secure Data Distribution in Cloud Environments",
+  "year": "2024",
+  "url": "http://arxiv.org/abs/2412.14495v1",
+  "venue": "arXiv",
+  "abstract": "Cloud computing is flourishing at a rapid pace. Significant consequences related to data security appear as a malicious user may get unauthorized access to sensitive data which may be misused, further. This raises an alarm-ringing situation to tackle the crucial issue related to data security and proactive malicious user prediction. This article proposes a Federated learning driven Malicious User Prediction Model for Secure Data Distribution in Cloud Environments (FedMUP). This approach firstly analyses user behavior to acquire multiple security risk parameters. Afterward, it employs the federated learning-driven malicious user prediction approach to reveal doubtful users, proactively. FedMUP trains the local model on their local dataset and transfers computed values rather than actual raw data to obtain an updated global model based on averaging various local versions. This updated model is shared repeatedly at regular intervals with the user for retraining to acquire a better, and more efficient model capable of predicting malicious users more precisely. Extensive experimental work and comparison of the proposed model with state-of-the-art approaches demonstrate the efficiency of the proposed work. Significant improvement is observed in the key performance indicators such as malicious user prediction accuracy, precision, recall, and f1-score up to 14.32%, 17.88%, 14.32%, and 18.35%, respectively.",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "FedPerturb: Covert Poisoning Attack on Federated Learning via Partial Perturbation",
+  "year": "2023",
+  "url": "https://doi.org/10.3233/faia230393",
+  "venue": "Frontiers in artificial intelligence and applications",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedRDF: A Robust and Dynamic Aggregation Function Against Poisoning Attacks in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/tetc.2024.3474484",
+  "venue": "IEEE Transactions on Emerging Topics in Computing",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FedSecure: Robust and Privacy-Preserving Intrusion Detection for IoT Networks Using Federated Learning under Poisoning Attacks and Non-IID Data",
+  "year": "2026",
+  "url": "https://doi.org/10.18280/ijsse.160707",
+  "venue": "International Journal of Safety and Security Engineering",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Attack Campaign Detection via Contrastive Encoding of Threat Indicators in Gradient Updates",
+  "year": "2026",
+  "url": "http://arxiv.org/abs/2609.04815v1",
+  "venue": "arXiv",
+  "abstract": "Detecting orchestrated cyberattack campaigns that span multiple organizations traditionally requires sharing sensitive telemetry and threat intelligence across institutional boundaries and country borders, a barrier that Federated Learning removes by training shared threat detectors directly on local data. We propose FedIoC, a modular framework in which clients fold locally available structured threat indicators into their gradient updates; we instantiate the client-side encoder with a supervised contrastive loss over IoC-matched flows. Within each training batch, flows that match any known indicator pattern form the positive set; the contrastive objective pulls their learned embeddings together and pushes non-IoC embeddings away, so that campaign-relevant structure is, by design, expressed in the gradient direction. Clients sharing indicators for the same attack campaign then produce aligned gradient components, which the server clusters by the cosine similarity of their updates to recover global campaign patterns without any direct IoC transmission. We evaluate FedIoC on two public threat-detection benchmarks distributed across FL clients that each observe only a fragment of every active campaign and hold disjoint indicator sets derived from their local telemetry. In this regime the FL server recovers cross-organizational campaign cohorts directly from gradient geometry. We contribute FedIoC as a modular framework for this setting, and use it to pinpoint the non-IID gradient structure as the main driver of recovery and to define the open problem of designing encoders that improve on it.",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Federated Contrastive Representation Learning for IoT Anomaly Detection Under Heterogeneous Data",
+  "year": "2026",
+  "url": "https://doi.org/10.20944/preprints202602.1749.v1",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Deep Learning-Based Intrusion Detection System for Multi-Attack Detection in MANETs",
+  "year": "2025",
+  "url": "https://doi.org/10.22214/ijraset.2025.75576",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Learning Attacks and Defenses: A Survey",
+  "year": "2022",
+  "url": "https://doi.org/10.1109/bigdata55660.2022.10020431",
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning Based DDoS Attacks Detection in Large Scale Software-Defined Network",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/tc.2024.3474180",
+  "venue": "IEEE Transactions on Computers",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning Poisoning Guard in Non-IID IDS",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/gcwkshps68340.2025.11591180",
+  "venue": "2025 IEEE Globecom Workshops (GC Wkshps)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Learning for IoT Intrusion Detection",
+  "year": "2023",
+  "url": "https://doi.org/10.3390/ai4030028",
+  "venue": "AI",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning for IoT Intrusion Detection: A Comparative Study of FedAvg and FedAvgM on the N-BaIoT Dataset",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/aespc67542.2025.11326850",
+  "venue": "2025 5th IEEE International Conference on Applied Electromagnetics, Signal Processing, &amp;amp; Communication (AESPC)",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Learning for Network Intrusion Detection Under Rare Attacks: Non-IID Client Partitioning, Calibration, and Operational Evaluation",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/noms69089.2026.11668140",
+  "venue": "NOMS 2026-2026 IEEE Network Operations and Management Symposium",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Learning for Privacy-Preserving Anomaly Detection in Decentralized IoT Environments",
+  "year": "2025",
+  "url": "https://doi.org/10.2139/ssrn.5273038",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated Learning for Privacy-Preserving Intrusion Detection in Heterogeneous IOT Networks",
+  "year": "2026",
+  "url": "https://doi.org/10.55041/ijsmt.v2i3.124",
+  "venue": "International Journal of Science Strategic Management and Technology",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning for Privacy-Preserving Intrusion Detection in Software-Defined Networks",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/access.2024.3395997",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning for Privacy-Preserving IoT Intrusion Detection under Extreme Non-IID Conditions",
+  "year": "2026",
+  "url": "https://doi.org/10.21609/jiki.v19i1.1687",
+  "venue": "Jurnal Ilmu Komputer dan Informasi",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning for intrusion detection system: Concepts, challenges and future directions",
+  "year": "2022",
+  "url": "https://doi.org/10.1016/j.comcom.2022.09.012",
+  "venue": "Computer Communications",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning in Edge Computing: Vulnerabilities, Attacks, and Defenses\u2014A Survey",
+  "year": "2026",
+  "url": "https://doi.org/10.3390/s26041275",
+  "venue": "Sensors",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning-Based Intrusion Detection in Industrial IoT Networks",
+  "year": "2025",
+  "url": "https://doi.org/10.3390/fi18010002",
+  "venue": "Future Internet",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning-Based Intrusion Detection in IoT Networks: Performance Evaluation and Data Scaling Study",
+  "year": "2025",
+  "url": "https://doi.org/10.3390/jsan14040078",
+  "venue": "Journal of Sensor and Actuator Networks",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning-Enhanced Blockchain Framework for Privacy-Preserving Intrusion Detection in Industrial IoT",
+  "year": "2025",
+  "url": "https://doi.org/10.48550/arxiv.2505.15376",
+  "venue": "arXiv",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning-Internet of Things Intrusion Detection Systems",
+  "year": "2025",
+  "url": "https://doi.org/10.22215/etd/2025-16969",
+  "venue": "Carleton University's Institutional Repository (MacOdrum Library, Carleton University)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated Learning: A Comparative Study of Defenses Against Poisoning Attacks",
+  "year": "2024",
+  "url": "https://doi.org/10.3390/app142210706",
+  "venue": "Applied Sciences",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated hybrid deep learning for multi-attack detection and classification in RPL-based 6LoWPAN networks",
+  "year": "2025",
+  "url": "https://doi.org/10.1007/s10791-025-09852-3",
+  "venue": "Discover Computing",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated learning for cyber attack detection to enhance security in protection schemes of cyber-physical energy systems",
+  "year": "2025",
+  "url": "https://doi.org/10.1016/j.iswa.2025.200590",
+  "venue": "Intelligent Systems with Applications",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated learning for distributed intrusion detection in IoT networks",
+  "year": "2025",
+  "url": "https://doi.org/10.1016/b978-0-44-329032-9.00009-9",
+  "venue": "Advanced Machine Learning for Cyber-Attack Detection in IoT Networks",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Federated learning for intrusion detection in IoT environments: a privacy-preserving strategy",
+  "year": "2025",
+  "url": "https://doi.org/10.1007/s43926-025-00169-7",
+  "venue": "Discover Internet of Things",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated learning in intrusion detection: advancements, applications, and future directions",
+  "year": "2025",
+  "url": "https://doi.org/10.1007/s10586-025-05325-w",
+  "venue": "Cluster Computing",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated transfer learning for rare attack class detection in network intrusion detection systems",
+  "year": "2025",
+  "url": "https://doi.org/10.1038/s41598-025-02068-x",
+  "venue": "Scientific Reports",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Federated vs. Centralized Model Robustness on N-BaIoT Under Adversarial Attacks",
+  "year": "2026",
+  "url": "https://doi.org/10.5281/zenodo.20467651",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "FreqFed: A Frequency Analysis-Based Approach for Mitigating Poisoning Attacks in Federated Learning",
+  "year": "2024",
+  "url": "https://doi.org/10.14722/ndss.2024.24620",
+  "venue": "Network and Distributed System Security Symposium",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "GAN-Driven Data Poisoning Attacks and Their Mitigation in Federated Learning Systems",
+  "year": "2023",
+  "url": "https://doi.org/10.3390/electronics12081805",
+  "venue": "Electronics",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Generalizing intrusion detection for heterogeneous networks: A stacked-unsupervised federated learning approach",
+  "year": "2023",
+  "url": "https://doi.org/10.1016/j.cose.2023.103106",
+  "venue": "Computers & Security",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "HADF: A Hybrid Adaptive Defense Framework Against Poisoning and Identity-Based Attacks in Federated Learning-Based IoT Intrusion Detection Systems",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/icis70006.2026.11811684",
+  "venue": "2026 IEEE/ACIS 27th International Conference on Computer and Information Science (ICIS)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Hybrid Federated Learning Framework for APT Attack Chain Detection and Privacy Enhancement",
+  "year": "2026",
+  "url": "https://doi.org/10.31449/inf.v50i2.13646",
+  "venue": "Informatica",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Intrusion Detection via Federated Learning: Tackling Non-IID Data and Poisoning Attacks",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/trustcom66490.2025.00223",
+  "venue": "2025 IEEE 24th International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Known Noise, Unknown Adversaries: Exploiting DP Structure for Byzantine Detection in Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.5281/zenodo.20137482",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Learning to Attack Federated Learning: A Model-Based Reinforcement Learning Attack Framework",
+  "year": "2022",
+  "url": "https://doi.org/10.52202/068431-2537",
+  "venue": "Advances in Neural Information Processing Systems 35",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Lightweight Federated Anomaly Detection for Resource-Constrained Edge IoT Systems",
+  "year": "2026",
+  "url": "https://doi.org/10.2139/ssrn.6901418",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "LoMar: A Local Defense Against Poisoning Attack on Federated Learning",
+  "year": "2021",
+  "url": "https://doi.org/10.1109/tdsc.2021.3135422",
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Local Model Poisoning Attacks to Byzantine-Robust Federated Learning",
+  "year": "2019",
+  "url": "https://doi.org/10.48550/arxiv.1911.11815",
+  "venue": "arXiv",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "METHOD FOR DETECTING ANOMALOUS LOCAL UPDATES AND ISOLATING MALICIOUS PARTICIPANTS IN FEDERATED LEARNING SYSTEMS",
+  "year": "2026",
+  "url": "https://doi.org/10.18372/2310-5461.70.21194",
+  "venue": "Science-based technologies",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "MITIGATING POISONING ATTACKS TO FEDERATED LEARNING IN IOTs ANOMALY DETECTION WITH ATTENTION AGGREGATION",
+  "year": "2024",
+  "url": "https://doi.org/10.56651/lqdtu.jst.v13.n02.925.ict",
+  "venue": "Journal of Science and Technique",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Manipulating the Byzantine: Optimizing Model Poisoning Attacks and Defenses for Federated Learning",
+  "year": "2021",
+  "url": "https://doi.org/10.14722/ndss.2021.24498",
+  "venue": "Network and Distributed System Security Symposium",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Membership Inference Attacks and Defenses in Federated Learning: A Survey",
+  "year": "2024",
+  "url": "https://doi.org/10.1145/3704633",
+  "venue": "ACM Computing Surveys",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Minimal data poisoning attack in federated learning for medical image classification: An attacker perspective",
+  "year": "2025",
+  "url": "https://doi.org/10.1016/j.artmed.2024.103024",
+  "venue": "Artificial Intelligence in Medicine",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Mitigating Poisoning Attack in Federated Learning",
+  "year": "2021",
+  "url": "https://doi.org/10.1109/ssci50451.2021.9659839",
+  "venue": "2021 IEEE Symposium Series on Computational Intelligence (SSCI)",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Mitigation of poisoning attack in federated learning by using historical distance detection",
+  "year": "2021",
+  "url": "https://doi.org/10.1109/csnet52717.2021.9614278",
+  "venue": "2021 5th Cyber Security in Networking Conference (CSNet)",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Model Poisoning Attack In Federated Learning Via Adversarial Examples",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/scset58950.2023.00021",
+  "venue": "2023 International Seminar on Computer Science and Engineering Technology (SCSET)",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Model Poisoning Attacks to Federated Learning via Multi-Round Consistency",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/cvpr52734.2025.01440",
+  "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Multi-Target Backdoor Attack Against Personalized Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.2139/ssrn.7451373",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Multi-Temporal Device Clustering for Federated Learning-Internet of Things Intrusion Detection Systems",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/tmlcn.2026.3706262",
+  "venue": "IEEE Transactions on Machine Learning in Communications and Networking",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Multi-metrics adaptively identifies backdoors in Federated learning",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/iccv51070.2023.00429",
+  "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "On the Impact of Malicious and Cooperative Clients on Validation Score-Based Model Aggregation for Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/icc45041.2023.10279500",
+  "venue": "ICC 2023 - IEEE International Conference on Communications",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "PHANTOM: Physics-Aware Adversarial Attacks against Federated Learning-Coordinated EV Charging Management System",
+  "year": "2026",
+  "url": "https://doi.org/10.1145/3779208.3785395",
+  "venue": "ACM Asia Conference on Computer and Communications Security (ASIA CCS)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "PLATFL: Privacy-Preserving Lightweight Asynchronous Trust-Based Federated Learning Framework for IoT Anomaly Detection",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/3scea68071.2026.11603157",
+  "venue": "IEEE International Conference on Smart Sustainable Systems for Computer and Engineering Applications (3SCEA)",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Performance-Based Neighbor Assessment Mechanism for Securing Decentralized Federated Learning-Enabled Intrusion Detection Systems Against Malicious IoT Clients",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/jiot.2026.3742835",
+  "venue": "IEEE Internet of Things Journal",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Poison to Detect: Detection of Targeted Overfitting in Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.56553/popets-2026-0131",
+  "venue": "Proceedings on Privacy Enhancing Technologies",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Poisoning Attack Mitigation for Privacy-Preserving Federated Learning-Based Energy Theft Detection",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/icc51166.2024.10622191",
+  "venue": "ICC 2024 - IEEE International Conference on Communications",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Poisoning Attack in Federated Learning Using Normalizing Flows",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/scset58950.2023.00075",
+  "venue": "2023 International Seminar on Computer Science and Engineering Technology (SCSET)",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Poisoning Attacks Against Non-IID Federated Learning with Mixed-Data Calibration",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/mlnlp63328.2024.10800660",
+  "venue": "2024 7th International Conference on Machine Learning and Natural Language Processing (MLNLP)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Poisoning Attacks and Defenses in Federated Learning: A Survey",
+  "year": "2023",
+  "url": "https://doi.org/10.48550/arxiv.2301.05795",
+  "venue": "arXiv",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Poisoning Attacks on Federated Learning for Autonomous Driving",
+  "year": "2024",
+  "url": "https://doi.org/10.3384/ecp208002",
+  "venue": "Link\u00f6ping electronic conference proceedings",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Poisoning Attacks on Federated Learning-based Wireless Traffic Prediction",
+  "year": "2024",
+  "url": "https://doi.org/10.23919/ifipnetworking62109.2024.10619763",
+  "venue": "IFIP Networking Conference (IFIP Networking)",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Poisoning Detection in Federated Learning System: An Adaptive Approach",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/icn60549.2023.10426100",
+  "venue": "2023 International Conference on Intelligent Communication and Networking (ICN)",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Privacy and Robustness in Federated Learning: Attacks and Defenses",
+  "year": "2022",
+  "url": "https://doi.org/10.1109/tnnls.2022.3216981",
+  "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Privacy-Preserving Federated Anomaly Detection for Distributed Iot Edge Devices Using Explainable Deep Learning",
+  "year": "2021",
+  "url": "https://doi.org/10.52710/anuval.2950",
+  "venue": "Anusandhanvallari",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Quantum-Resilient Adaptive Intrusion Detection Using Federated Learning in IoT Networks",
+  "year": "2025",
+  "url": "https://doi.org/10.5220/0014930000005024",
+  "venue": "Proceedings of the 1st International Conference on Computational and Cognitive Systems Science",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Reconstruct Attack from Historical Updates Against Byzantine Robust Federated Learning",
+  "year": "2023",
+  "url": "https://doi.org/10.1109/cisds61173.2023.00013",
+  "venue": "2023 2nd International Conference on Frontiers of Communications, Information System and Data Science (CISDS)",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Research on Block Chain Defense against Malicious Attack in Federated Learning",
+  "year": "2021",
+  "url": "https://doi.org/10.1145/3460537.3460540",
+  "venue": "2021 The 3rd International Conference on Blockchain Technology",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Review for \"Secure federated learning for detection and classification of attacks in multi-controller SDN network slices\"",
+  "year": "2026",
+  "url": "https://doi.org/10.1088/2631-8695/ae654e/v1/review2",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Robust Client Behavior Tracking for Malicious Detection in Secure-Aggregated Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.25258/ijddt.16.78s.5",
+  "venue": "International Journal of Drug Delivery Technology",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Robust Federated Learning for execution time-based device model identification under label-flipping attack",
+  "year": "2023",
+  "url": "https://doi.org/10.1007/s10586-022-03949-w",
+  "venue": "Cluster Computing",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Robust and Privacy-Preserving Federated Learning Against Malicious Clients: A Bulyan-Based Adaptive Differential Privacy Framework",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/access.2025.3596627",
+  "venue": "IEEE Access",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Robust federated learning for detecting false data injection attacks in advanced metering infrastructure under non-IID data",
+  "year": "2026",
+  "url": "https://doi.org/10.1038/s41598-026-72303-6",
+  "venue": "Scientific Reports",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Robust federated learning for intelligent IoT networks via domain-shift elimination and clustered anomaly detection",
+  "year": "2026",
+  "url": "https://doi.org/10.1016/j.ijin.2026.10.005",
+  "venue": "International Journal of Intelligent Networks",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "RobustFSM: Submodular Maximization in Federated Setting with Malicious Clients",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/bigdata66926.2025.11402310",
+  "venue": "2025 IEEE International Conference on Big Data (BigData)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "SAFELOC: Overcoming Data Poisoning Attacks in Heterogeneous Federated Machine Learning for Indoor Localization",
+  "year": "2025",
+  "url": "https://doi.org/10.23919/date64628.2025.10993205",
+  "venue": "Design, Automation, and Test in Europe",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "SCGFL: A Multi-Objective Privacy-Preserving Federated Learning Scheme with Dropout Tolerance and Poisoning Attack Resistance",
+  "year": "2026",
+  "url": "https://doi.org/10.3390/app162412445",
+  "venue": "Applied Sciences",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "SECURE DETECTION OF MALICIOUS CLIENTS IN FEDERATED LEARNING USING ROBUST AGGREGATION TECHNIQUES",
+  "year": "2026",
+  "url": "https://openalex.org/W7217939001",
+  "venue": "American Journal of Management and IOT Medical Computing",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Safe-FedLLM++: Detecting and Mitigating Malicious Client LoRA Updates in Federated Large Language Models",
+  "year": "2026",
+  "url": "https://doi.org/10.2139/ssrn.7397685",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "SecFedNIDS: Robust defense for poisoning attack against federated learning-based network intrusion detection system",
+  "year": "2022",
+  "url": "https://doi.org/10.1016/j.future.2022.04.010",
+  "venue": "Future Generation Computer Systems",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Secure Federated Learning against Model Poisoning Attacks via Client Filtering",
+  "year": "2023",
+  "url": "http://arxiv.org/abs/2304.00160v2",
+  "venue": "arXiv",
+  "abstract": "Given the distributed nature, detecting and defending against the backdoor attack under federated learning (FL) systems is challenging. In this paper, we observe that the cosine similarity of the last layer's weight between the global model and each local update could be used effectively as an indicator of malicious model updates. Therefore, we propose CosDefense, a cosine-similarity-based attacker detection algorithm. Specifically, under CosDefense, the server calculates the cosine similarity score of the last layer's weight between the global model and each client update, labels malicious clients whose score is much higher than the average, and filters them out of the model aggregation in each round. Compared to existing defense schemes, CosDefense does not require any extra information besides the received model updates to operate and is compatible with client sampling. Experiment results on three real-world datasets demonstrate that CosDefense could provide robust performance under the state-of-the-art FL poisoning attack.",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Secure adaptive federated learning for scalable anomaly detection in industrial IoT networks",
+  "year": "2026",
+  "url": "https://doi.org/10.1038/s41598-026-37819-x",
+  "venue": "Scientific Reports",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "SecureDyn-FL: A Robust Privacy-Preserving Federated Learning Framework for Intrusion Detection in IoT Networks",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/tnsm.2025.3647642",
+  "venue": "IEEE Transactions on Network and Service Management",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "SecureFed: A Two-Phase Framework for Detecting Malicious Clients in Federated Learning",
+  "year": "2025",
+  "url": "https://doi.org/10.1109/iri66576.2025.00043",
+  "venue": "2025 IEEE International Conference on Information Reuse and Integration and Data Science (IRI)",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "SecureFedIDS: Enhancing Federated Intrusion Detection in Smart Home IoT Networks through Malicious Update Detection and Blockchain Verification",
+  "year": "2026",
+  "url": "https://doi.org/10.2139/ssrn.7659378",
+  "venue": "",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Semi-Synchronous Hierarchical Federated Learning (Shfl) for Heterogeneous Iot Environments: An Shfl-Based Anomaly Detection in Iot Use Cases",
+  "year": "2022",
+  "url": "https://doi.org/10.2139/ssrn.4039866",
+  "venue": "SSRN Electronic Journal",
+  "abstract": "",
+  "queries": [
+   "Q5"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "SpaceTime: A Deep Similarity Defense Against Poisoning Attacks in Federated Learning",
+  "year": "2025",
+  "url": "https://doi.org/10.3390/bdcc9120313",
+  "venue": "Big Data and Cognitive Computing",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "SparseFed: Mitigating Model Poisoning Attacks in Federated Learning with Sparsification",
+  "year": "2021",
+  "url": "http://arxiv.org/abs/2112.06274v1",
+  "venue": "arXiv",
+  "abstract": "Federated learning is inherently vulnerable to model poisoning attacks because its decentralized nature allows attackers to participate with compromised devices. In model poisoning attacks, the attacker reduces the model's performance on targeted sub-tasks (e.g. classifying planes as birds) by uploading \"poisoned\" updates. In this report we introduce \\algoname{}, a novel defense that uses global top-k update sparsification and device-level gradient clipping to mitigate model poisoning attacks. We propose a theoretical framework for analyzing the robustness of defenses against poisoning attacks, and provide robustness and convergence analysis of our algorithm. To validate its empirical efficacy we conduct an open-source evaluation at scale across multiple benchmark datasets for computer vision and federated learning.",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "arXiv"
+  ]
+ },
+ {
+  "title": "Survey on federated learning threats: Concepts, taxonomy on attacks and defences, experimental study and challenges",
+  "year": "2022",
+  "url": "https://doi.org/10.1016/j.inffus.2022.09.011",
+  "venue": "Information Fusion",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "TMRGNN: Temporal Multi-Relation Graph Neural Network for Malicious Client Detection in Federated Learning",
+  "year": "2026",
+  "url": "https://doi.org/10.1109/ojcoms.2026.3673841",
+  "venue": "IEEE Open Journal of the Communications Society",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Temporal Analysis of\u00a0Adversarial Attacks in\u00a0Federated Learning",
+  "year": "2025",
+  "url": "https://doi.org/10.1007/978-3-031-83157-7_13",
+  "venue": "Machine Learning, Deep Learning and AI for Cybersecurity",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Threats, attacks and defenses to federated learning: issues, taxonomy and perspectives",
+  "year": "2022",
+  "url": "https://doi.org/10.1186/s42400-021-00105-6",
+  "venue": "Cybersecurity",
+  "abstract": "",
+  "queries": [
+   "Q1"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Time-Aware Security Intelligence for Federated Financial Systems: Deep Reinforcement Learning Against Temporal Poisoning Attacks",
+  "year": "2025",
+  "url": "https://doi.org/10.20944/preprints202510.0141.v1",
+  "venue": "Preprints.org",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Towards Adapting Federated & Quantum Machine Learning for Network Intrusion Detection: A Survey",
+  "year": "2025",
+  "url": "https://doi.org/10.48550/arxiv.2509.21389",
+  "venue": "arXiv",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Trustworthy Federated Intrusion Detection for the Future Internet: A Critical Review and Evaluation Framework",
+  "year": "2026",
+  "url": "https://doi.org/10.20944/preprints202610.1144.v1",
+  "venue": "Preprints.org",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "VigilFed: Vigilant Federated Learning based on Collaborative Detection of Coordinated Attacks",
+  "year": "2026",
+  "url": "https://doi.org/10.1016/j.procs.2026.09.506",
+  "venue": "Procedia Computer Science",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ },
+ {
+  "title": "Watermarking in Secure Federated Learning: A Verification Framework Based on Client-Side Backdooring",
+  "year": "2023",
+  "url": "https://doi.org/10.1145/3630636",
+  "venue": "ACM Transactions on Intelligent Systems and Technology",
+  "abstract": "",
+  "queries": [
+   "Q2"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "When Can a Byzantine-Affected Federated Intrusion Detector Take a Certified Step? A Client-Indexed Reference Feasibility Study",
+  "year": "2026",
+  "url": "https://doi.org/10.2139/ssrn.7757361",
+  "venue": "SSRN Electronic Journal",
+  "abstract": "",
+  "queries": [
+   "Q4"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "Zero-X: A Blockchain-Enabled Open-Set Federated Learning Framework for Zero-Day Attack Detection in IoV",
+  "year": "2024",
+  "url": "https://doi.org/10.1109/tvt.2024.3385916",
+  "venue": "IEEE Transactions on Vehicular Technology",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "OpenAlex"
+  ]
+ },
+ {
+  "title": "\u0394 SFL: (Decoupled Server Federated Learning) to Utilize DLG Attacks in Federated Learning by Decoupling the Server",
+  "year": "2023",
+  "url": "https://doi.org/10.5220/0012150700003555",
+  "venue": "Proceedings of the 20th International Conference on Security and Cryptography",
+  "abstract": "",
+  "queries": [
+   "Q3"
+  ],
+  "sources": [
+   "Crossref"
+  ]
+ }
+]
